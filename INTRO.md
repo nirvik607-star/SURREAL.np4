@@ -1,25 +1,19 @@
-# Intro 04 • From pavement to black
+# Intro • Review before another edit
 
-## Requested cut
+## Direction after Intro 04
 
-Keep the awkward stare and the raw phone footage. Production should emerge gradually. Keep the private v3 mix from zero through 19.34 s, including the continuous piano, full band, live voice and both recorded phrases. No added doubles, blip, obvious ducking or time stretching. Use the whole upright compositions on a quiet black 16:9 canvas. No haircut, hand crop or digital push on moving portraits.
+Keep the awkward stare and recognizable piano phrase, a short real curtain between piano and band, the portrait concert, a continuous push into grass and the opening sung exchange on black. Keep the title reveal out. Preserve face and hands. No haircut, isolated hand crop, electronic blip or separate credit card. Work from originals. The previous renderer and v3 mix describe historical tests.
 
-1. **Piano.** Keep face and hands in frame. Let the first recognizable phrase play. Carry the piano across the next cut.
-2. **Curtain between piano and band.** Make it brief. Use the real moving silhouette and impact, treatment B, amber and violet light, **NP4 productions** in Bodoni, subtle shimmer and a physical Shot on iPhone credit with the private byline. Combine into one legible composition if needed. No separate card. The previous lettering visibly slid over the moving cloth. Anchor the projection to the same folds throughout. Keep the exact filming mark provisional.
-3. **Band.** Cut on the first brass and run the complete 7.737 s take at native speed. Sync dithered whisper lettering to the actual outtake. Make it part of the sidewalk, following ground perspective, surface texture, movement and existing edges. Preserve the performers and legibility.
-4. **Grass last.** Hold the actual final band frame as speech resolves. Push into that frame’s foreground grass. Layer real blades at different depths, let green and violet separate, then break highlights into dots. The grass is the last photographed image. Remove the title reveal entirely.
-5. **First lyrics.** Start the song from the beginning after the grass push. Reach black before the first sung pickup, which occurs within the first second. Animate the actual first words in sync on black. No vocal over grass, missing pickup, static caption slides or intervening logo. Continue through a complete opening exchange. Keep later verses and B-roll for another pass.
+- **Piano and band.** Remove the loud opening band passage. Determine its exact boundaries and whether the picture moves with that edit. Preserve the live voice and both recorded whispers. The piano should keep playing until the music takes over. Carry recognizable band sound into the track too. Rebuild from separate sources so timing, entrance, gain and tails can change independently. The previous equal-level target and rigid v3 lock are superseded.
+- **Curtain.** The real shadow, amber and violet light and treatment B remain reference points. The moving result still looks low quality. Inspect original motion, retiming, fabric texture, projection, occlusion and lettering separately before deciding which treatment to keep. The last design combined NP4 productions, the filming mark and private byline. Final artwork and type are pending.
+- **Whispers.** The pavement lettering missed the target. Use the black side space beside the portrait band to explore quiet, shaded type following the actual voice. Establish whether it replaces all embedded lettering, how each repetition is placed and what happens as the margins disappear. Keep eyes on the scene.
+- **Grass.** Keep the opening character of the push. Start while the band image is still moving. Carry the same point of interest and velocity through the source boundary. Accelerate after the live sound resolves. Determine which sound marks that change. Finish the move deliberately so it flows into the first lyric.
+- **Song.** Weave the instrumental entrance under the piano and band. An extended vocal-free opening or a carefully looped fragment is a candidate. Check source availability and audible repetition first. Separate the musical fade from the vocal entry. Preserve the pickup and let the first words arrive on black. Discuss whether the voice, text or both should build gradually.
+- **Lyrics.** Reset to simple forms at the start. Bring words in individually with the voices. The previous font mix, distortion, texture and animation quality were rejected. Ask how much movement is welcome and whether any dithering survives. Let the creator specify examples before generalizing. See [reference roles and review questions](REVIEW.md).
 
-## Proposed execution to test
+## Delivery context
 
-- Try cutting from piano around 7.17 s, leaving about 2.34 s for the curtain before brass at 9.51 s. Test a short section around the impact with minimal tilt. Let the real shadow reveal the mark. If the impact needs sound, keep it subtle under the piano. Track several local fabric features forward and backward from a clear frame using source timestamps. Warp one ink layer with the cloth, preserve shadows and vary only its light. Shorten the overlay if tracking breaks. Check start, middle and end at full size and watch for sliding at speed.
-- Use the first recorded phrase near 14.69 s to draw letters from concrete grain in shallow perspective. The second near 16.79 s can lift the same dots from their impressions and carry the final word across the grass edge. Time individual words by ear. Hold the frame from about 17.25 s through the last breath. Keep text steady on that hold.
-- Give the push its own brief sound bridge from the piano decay and outdoor air. Let the last grass dots disappear into black. Reuse their positions for the first lyric. Time the song to picture without trimming the first notes. Verify the precise vocal onset from the recording. The change around song time 12 s is much later.
-- Give the two voices distinct rhythms and shapes. Let one line open from negative space and a reply unfold from a shared letter. Vary dot scale, weight and spacing on each repeat. Save a single solid or colored accent for a stressed word. Keep each word readable on a phone. Use provisional type until the reference arrives.
-
-## Review
-
-Export one local 1080p review MP4. Inspect motion and sound around both cuts, the whisper repetitions, the hold and the first sung syllable. Check full decode, sync and levels. Keep media, lyrics, transcripts, private credits, paths and exports outside the public repository.
+The intro review used a 16:9 canvas with portrait material. [VISION.md](VISION.md) describes a vertical main edit and phone playback with an external speaker. Resolve how the intro connects to that canvas before relying on side text across the song. The vision’s earlier type ideas remain proposals. Review the framing, audio and readability on the intended device.
 
 ## Source evidence
 
