@@ -1,0 +1,7 @@
+{
+  "piano":"assets/IMG_9478.MOV", "piano_in":0, "piano_out":3.5,
+  "band":"assets/IMG_9179.MOV", "band_in":0, "band_out":4.8,
+  "whisper":[2.3,4.2],
+  "curtain":"assets/IMG_9534.MOV", "curtain_in":0, "post_fall":2.8,
+  "song":"assets/song.wav", "song_in":0, "song_reveal":3.4
+}

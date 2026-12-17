@@ -1,0 +1,19 @@
+# Public repo. Only source and editorial state belong here.
+assets/
+media/
+renders/
+private/
+.venv/
+.env*
+__pycache__/
+*.local.*
+*.[Mm][Oo][Vv]
+*.[Mm][Pp]4
+*.[Mm]4[AaVv]
+*.[Ww][Aa][Vv]
+*.[Ff][Ll][Aa][Cc]
+*.[Mm][Pp]3
+*.zip
+*.jpg
+*.png
+intro/
