@@ -1,25 +1,25 @@
-# Intro 03 • Audio audition first
+# Intro 04 • From pavement to black
 
-The viewer should feel the awkwardness and wonder what is happening musically from the first sound of the band. Keep the phone footage raw. Let production value emerge gradually. No haircut or electronic blip.
+## Requested cut
 
-## Audio audition
+Keep the awkward stare and the raw phone footage. Production should emerge gradually. Keep the private v3 mix from zero through 19.34 s, including the continuous piano, full band, live voice and both recorded phrases. No added doubles, blip, obvious ducking or time stretching. Use the whole upright compositions on a quiet black 16:9 canvas. No haircut, hand crop or digital push on moving portraits.
 
-- **Piano.** Keep the whole portrait frame, including face and hands. Let the stare and silence breathe, then play through a recognizable phrase. The previous 3.733 s picture cut felt rushed. Audition the cut after the phrase around source 7.89 s or later. No cut to a hand crop.
-- **Concert.** Show the complete 7.737 s take from its first frame, full portrait at native speed. Keep the piano playing continuously and comparably present through the horn and whisper. No obvious gain drop or replacement with just a tail. Try a short, gentle brass entrance under the last piano moment, preserving the first attack and sync. Prefer a clean picture cut. A key-white to pale stone match is optional only if effortless.
-- **Whisper.** Start the disbelief with the first brass. The supplied recording guides the wording and phrasing. Layer it over the original live whisper. Keep both audible. Listen for distracting echoes or competing consonants and adjust alignment by ear. The earlier estimate of a late entrance is inconclusive. Check the full mix for clipping and stop for listening review.
+1. **Piano.** Keep face and hands in frame. Let the first recognizable phrase play. Carry the piano across the next cut.
+2. **Curtain between piano and band.** Make it brief. Use the real moving silhouette and impact, treatment B, amber and violet light, **NP4 productions** in Bodoni, subtle shimmer and a physical Shot on iPhone credit with the private byline. Combine into one legible composition if needed. No separate card. The previous lettering visibly slid over the moving cloth. Anchor the projection to the same folds throughout. Keep the exact filming mark provisional.
+3. **Band.** Cut on the first brass and run the complete 7.737 s take at native speed. Sync dithered whisper lettering to the actual outtake. Make it part of the sidewalk, following ground perspective, surface texture, movement and existing edges. Preserve the performers and legibility.
+4. **Grass last.** Hold the actual final band frame as speech resolves. Push into that frame’s foreground grass. Layer real blades at different depths, let green and violet separate, then break highlights into dots. The grass is the last photographed image. Remove the title reveal entirely.
+5. **First lyrics.** Start the song from the beginning after the grass push. Reach black before the first sung pickup, which occurs within the first second. Animate the actual first words in sync on black. No vocal over grass, missing pickup, static caption slides or intervening logo. Continue through a complete opening exchange. Keep later verses and B-roll for another pass.
 
-## Picture direction after audio review
+## Proposed execution to test
 
-- **Framing.** Landscape remains the overall preference. Fit both upright shots uncropped with quiet side space on a 16:9 canvas as the first test. Keep natural camera movement. No digital pushes on either portrait shot. Let the real landscape curtain fill the frame.
-- **Curtain.** Preserve native sound, impact and movement. B is selected. After the silhouette falls, project **NP4 productions** into the fabric with amber/violet light and Bodoni type. Match the private 7.728333 s still. Check fold tracking, translucency, shadow softness, occlusion and drift. Add a subtle, perceptible shimmer tied to the light. No frozen or synthetic curtain.
-- **Credit.** Integrate the exact Shot on iPhone mark and confirmed private byline into the scene with the same physical treatment. No separate black card. Exact artwork/reference is pending. Keep the name outside Git.
-- **Reveal.** Keep the original curtain sound. As the whisper ends and the song enters from its beginning, follow the closing shot into the grass with a slow push. Layer additional grass imagery at different depths. Let color shifts and motion intensify with the music. Reserve this psychedelic treatment for after the production identity. Sync **SURREAL.NP4** to a musical cue and fade to black with the song continuing. The precise audio blend and cue are open.
+- Try cutting from piano around 7.17 s, leaving about 2.34 s for the curtain before brass at 9.51 s. Test a short section around the impact with minimal tilt. Let the real shadow reveal the mark. If the impact needs sound, keep it subtle under the piano. Track several local fabric features forward and backward from a clear frame using source timestamps. Warp one ink layer with the cloth, preserve shadows and vary only its light. Shorten the overlay if tracking breaks. Check start, middle and end at full size and watch for sliding at speed.
+- Use the first recorded phrase near 14.69 s to draw letters from concrete grain in shallow perspective. The second near 16.79 s can lift the same dots from their impressions and carry the final word across the grass edge. Time individual words by ear. Hold the frame from about 17.25 s through the last breath. Keep text steady on that hold.
+- Give the push its own brief sound bridge from the piano decay and outdoor air. Let the last grass dots disappear into black. Reuse their positions for the first lyric. Time the song to picture without trimming the first notes. Verify the precise vocal onset from the recording. The change around song time 12 s is much later.
+- Give the two voices distinct rhythms and shapes. Let one line open from negative space and a reply unfold from a shared letter. Vary dot scale, weight and spacing on each repeat. Save a single solid or colored accent for a stressed word. Keep each word readable on a phone. Use provisional type until the reference arrives.
 
-## Lyric direction for a later pass
+## Review
 
-Start on black when the song vocals enter. Let dithered words appear from empty space, drift into frame or unfold from other words. Use the pending font reference as the base. Vary color, type, scale and texture for emphasis, including occasional solid words. Integrate type with saturated glimpses of B-roll, often under a second each.
-
-**Proposed experiments, awaiting review.** Let the last grass highlights break into dots that reform as the first lyric after black. Open a letter onto a moving memory, expand the footage to fill the frame, then collapse its silhouette into the next word. Test these on one phrase before extending the treatment.
+Export one local 1080p review MP4. Inspect motion and sound around both cuts, the whisper repetitions, the hold and the first sung syllable. Check full decode, sync and levels. Keep media, lyrics, transcripts, private credits, paths and exports outside the public repository.
 
 ## Source evidence
 

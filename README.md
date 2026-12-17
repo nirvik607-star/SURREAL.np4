@@ -1,13 +1,11 @@
 # SURREAL.NP4
 
-**Intro 03 • Ready for an audio audition.** The new whisper is available privately. Neither the mix nor a new cut has been tested. The wide cut at `9eea1be` was rejected for framing and timing. Preserve full portrait compositions in the next picture pass.
+**Intro 04 • Revision requested.** The prior 41.8 s local export passed decode and sync checks, but the curtain lettering slipped, the scene ran long and the title interrupted the transition. Keep the 19.34 s v3 opening mix. The song vocal starts within its first second. The grass needs its own time before playback.
 
-The [brief](INTRO.md) now covers the grass transition and dithered lyrics on black. Exact music cues and typography remain open. Review one real curtain frame using treatment B before animating. The filming mark and lyric font references are pending.
-
-[Prior renderer and checks](render/README.md) · [Session protocol](AGENTS.md)
+The [revised brief](INTRO.md) distinguishes requested changes from proposed timing and effects. The filming mark and font references are pending. This revision has yet to be rendered.
 
 ## Next chat
 
 ```text
-Resume SURREAL.NP4 Intro 03. Read AGENTS.md, README.md and only the piano, concert and whisper notes in INTRO.md. Locate the private originals and supplied voice recording. Audition audio only. Hold the piano through a recognizable phrase, then keep it clearly audible under the entire native-speed concert. Start disbelief with the first brass. Layer the recording over the live whisper for clarity. Keep both audible. Check timing, intelligibility, piano continuity and clipping. Share one local listening preview and stop for review. Skip visuals and old render scripts. The pending logo and font can wait.
+Build Intro 04 from the private v3 mix and camera originals. Read AGENTS.md, README.md and INTRO.md. Locate the brass and first sung pickup first. Cut piano → short tracked curtain → full band → held last frame into grass → kinetic lyrics on black. Embed both whispers in the pavement on their syllables. Remove the title entirely. Check fabric drift, intact v3 timing and readability from the first vocal. Use provisional type while artwork is pending. Deliver one verified local MP4 through the opening exchange. Skip later verses and the old cut order.
 ```
