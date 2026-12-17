@@ -2,7 +2,17 @@
 
 Run from repo root with Python 3.10+, FFmpeg and FFprobe (tested with FFmpeg 7.1, libx264, zscale and tonemap). Install Python dependencies with `python -m pip install -r requirements.txt`. For Intro 03 use Windows fonts including Bodoni MT Black, Georgia Bold Italic and Segoe UI Semibold. NP4_FONTS can point to that directory. The old Intro 02 tools instead expect URW Base35 or Windows Arial.
 
-## Intro 03 B • private review
+## Current • widescreen
+
+Set NP4_BYLINE locally to the byline including “by”. Use a fresh private output directory. The integrated review uses the Windows fonts below and outputs a 960×540 SDR video, mix and five stereo stems. Substitute private source paths in order.
+
+```text
+python render/wide.py assets/piano.mov assets/band.mov assets/curtain.mov assets/song.mp3 renders/wide
+```
+
+The previous portrait scripts and their timing assumptions are retained for reference only.
+
+## Previous Intro 03 B • portrait
 
 Set NP4_CREDIT locally to the full confirmed byline. It defaults to “Shot on iPhone”. Supply paths in this order, substituting the private filenames.
 

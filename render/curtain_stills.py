@@ -46,7 +46,7 @@ def glyphs(text, font, w, h):
     return layer.crop(layer.getbbox()).resize((w, h), Image.Resampling.LANCZOS)
 
 
-def project(crop, look, fonts, *, anchor=(303, 592), tilt=0, opacity=1):
+def project(crop, look, fonts, *, anchor=(303, 592), tilt=0, opacity=1, mask_only=False):
     name, top, bottom, w, h, sw, sh, softness = look
     plate = Image.new('L', (W, H))
     plate.paste(glyphs('NP4', fonts / top, w, h), ((W - w) // 2, (H - h - sh) // 2 - 9))
@@ -73,6 +73,8 @@ def project(crop, look, fonts, *, anchor=(303, 592), tilt=0, opacity=1):
     # The forward ridge scatters more light. Preserve the existing dark shapes.
     veil = np.clip(1 - 1.65 * fold - 8 * np.maximum(slope, 0), .48, 1)
     shadow *= veil * np.clip((soft - .18) * 6, 0, 1)
+    if mask_only:
+        return Image.fromarray(np.uint8(np.clip(shadow * 255, 0, 255)))
     shade = shadow[:, :, None]
     if name == 'B':
         # Smoky indigo in the darks, peach in the light.

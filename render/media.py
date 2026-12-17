@@ -153,7 +153,7 @@ def video(path, start, count, *, hlg_npl=None):
             raise ValueError(f"Decode failed for {path}")
 
 
-def encode(frames, wav, output):
+def encode(frames, wav, output, *, size=(W, H)):
     # New raw RGB input is separate from camera bitstreams, metadata and DV RPU.
     cmd = [
         "ffmpeg",
@@ -165,7 +165,7 @@ def encode(frames, wav, output):
         "-pix_fmt",
         "rgb24",
         "-s",
-        f"{W}x{H}",
+        f"{size[0]}x{size[1]}",
         "-r",
         str(FPS),
         "-i",

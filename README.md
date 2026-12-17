@@ -1,9 +1,11 @@
 # SURREAL.NP4
 
-**Intro 03 B • Private rough cut ready for review.** Read [the active brief](INTRO.md). B is the selected curtain look. Keep this pass mostly raw. Haircut → piano → trumpet and whisper → moving curtain → SURREAL.NP4 → black. Stop there.
+**Intro 03 • Widescreen review.** [Current brief](INTRO.md). The haircut is removed. Open in portrait on the piano stare, cut wide to the keys and keep 16:9 through the concert, filming credit, real curtain and song reveal. Stop on black with music playing.
 
-All sources were checked locally. The review is 26.067 s, 540×960 at 30 fps. Sampled cuts, curtain movement, byline and reveal were inspected. Verified 782 frames, limited-range Rec.709 and continuing audio over black. Music enters at 17.033 s. The reveal lands around 23.08 s. Personal media and the confirmed credit stay private.
+The 24.6 s private review uses the local renderer at 960×540, 30 fps. The full band performance is lightly retimed around the natural-speed whisper. Piano continues underneath. A dedicated credit replaces the small byline. Curtain B stays amber/violet with a brief color separation ahead of the reveal.
 
-**Next** • Review the pause at 3.73 s, whisper around 14.6–16.3 s and projection around 21.1–22.7 s on a phone. Check for sliding on the fabric and whether the joke earns its place. The horn still masks some words. Motion, sound and timing await approval. Rework only the affected sections before a higher-resolution pass.
+**Next** • Check the full overlap, whisper clarity, projection motion and transition at normal speed. Confirm the credit design before finishing. The review uses Windows type and manual motion keys. Resolve import and phone playback remain unverified.
 
-[Renderer and checks](render/README.md) · [Later direction](VISION.md) · [Session protocol](AGENTS.md)
+Prioritize low usage. Cache unchanged shots locally and review changed ranges first. Keep personal media, stems, timelines and the byline out of Git.
+
+[Render notes](render/README.md) · [Session protocol](AGENTS.md)
