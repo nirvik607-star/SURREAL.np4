@@ -1,11 +1,11 @@
 # SURREAL.NP4
 
-**Active pass • Intro 02 A, awaiting sources.** Read [intro direction](INTRO.md). Piano opens. The haircut is review-only. End with music over black and wait for review before the main video.
+**Intro 03 • Curtain review pending.** Read [the active brief](INTRO.md). The experimental opening runs haircut → piano → trumpet and whisper → shower curtain → song reveal → black. Stop there.
 
-The creator identified IMG_9478 (piano), IMG_9179 (band and whisper), IMG_9534 (curtain) and 5AF5E89C…11EE2 (haircut). None of the four originals or the song was available for this pass. No thumbnail search needed.
+All four clips and the song were located privately. Source tags, selected frames and audio were checked. Three private stills use one actual post-fall frame. A follows the natural shadow, B uses amber and violet with a serif face, C splits color. B is the recommendation. A private whisper comparison is also ready.
 
-**Verified** • Synthetic curtain/title study and generated SDR, HLG and PQ edit test. Output checked for Rec.709, frame count and continuing audio over black. DV routing tested with simulated metadata only. No actual footage, mix or phone playback verified.
+Sample encodes passed limited-range Rec.709 checks. Bright HLG shots needed exposure trims. Motion tracking, the full cut, final mix and phone playback remain untested. The old Intro 02 script still contains the obsolete blip, frozen curtain and fictional timings.
 
-**Next** • Access the clips and song excerpt privately. Check HDR tags and any visible badge, mark the real cues, confirm credit spelling and render A. Review B separately. Timings in the example are fictional.
+**Next** • Get a curtain selection before rendering motion. Confirm the iPhone credit spelling. Then track the moving fabric, assemble Intro 03 and check the whisper and song sync. Keep all media and review files private.
 
-[Renderer and checks](render/README.md) · [Later creative direction](VISION.md) · [Session protocol](AGENTS.md)
+[Renderer and checks](render/README.md) · [Later direction](VISION.md) · [Session protocol](AGENTS.md)

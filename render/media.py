@@ -42,7 +42,8 @@ def dv(s):
     )
 
 
-def conversion(s):
+def conversion(s, *, hlg_npl=None):
+    """Optional HLG exposure trim for reviewed shots. Keep other routes unchanged."""
     tr = s.get("color_transfer")
     profile = next((d for d in s["side"] if "dv_profile" in d), {})
     # Decode only a compatible base layer. Profile 5 uses a different color model.
@@ -57,14 +58,20 @@ def conversion(s):
         if not base or tr not in (None, "unknown", base):
             raise ValueError(f"Check DV base layer before editing: {compat}, {tr}")
         tr = base
+    if hlg_npl is not None and (
+        tr != "arib-std-b67" or type(hlg_npl) is not int or not 100 <= hlg_npl <= 1000
+    ):
+        raise ValueError("HLG trim requires an HLG source and an integer of 100–1000")
     if tr in ("arib-std-b67", "smpte2084"):
         if s.get("color_primaries") not in ("bt2020", "unknown") or s.get(
             "color_space"
         ) not in ("bt2020nc", "unknown"):
             raise ValueError("Check nonstandard HDR primaries or matrix")
+        # Hold the Mobius shoulder fixed across frames when trimming bright HLG.
+        peak = ":peak=10" if hlg_npl is not None else ""
         return (
-            f"zscale=pin=bt2020:min=bt2020nc:tin={tr}:t=linear:npl=100,"
-            "format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=mobius:param=0.3:desat=2,"
+            f"zscale=pin=bt2020:min=bt2020nc:tin={tr}:t=linear:npl={hlg_npl or 100},"
+            f"format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=mobius:param=0.3:desat=2{peak},"
             "zscale=t=bt709:m=bt709:r=limited,format=yuv444p10le,"
         )
     if (
@@ -109,11 +116,11 @@ def verify(path):
     report(path)
 
 
-def video(path, start, count):
+def video(path, start, count, *, hlg_npl=None):
     import numpy as np
 
     filt = (
-        conversion(probe(path))
+        conversion(probe(path), hlg_npl=hlg_npl)
         + f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:"
         f"force_divisible_by=2:flags=lanczos,crop={W}:{H},setsar=1,format=rgb24"
     )

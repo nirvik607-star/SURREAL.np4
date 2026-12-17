@@ -1,21 +1,37 @@
-# Intro 02 • Edit A
+# Intro 03 • Haircut first
 
-**Scope** • The opening earns a laugh, then quietly reveals how carefully the film is made. Keep the first cut the sharpest. All durations and levels below are provisional.
+The viewer thinks this is a silly personal video. Let the first signs of careful production emerge through the sound, then the curtain. The haircut is experimental. Drop it later if it makes the opening too unserious.
 
-| Cue | Picture | Sound |
-| --- | --- | --- |
-| 01 • IMG_9478 | Start on the awkward look into camera. Hold until the silence feels deliberate. Small warm shift and soft corners. | Room tone, then a few piano notes. |
-| 02 • IMG_9179 | Hard cut on the trumpet attack. Slightly cooler. | One short blip. Bend the piano tail backwards, low-pass and echo it, then duck under the trumpet. |
-| 03 • Same take | Stay on the band for the whispered joke. | Mark actual words by ear. Try +2 dB on just that interval. Shared ambience also rises. No replacement voice. |
-| 04 • IMG_9534 | A 0.40 s dissolve leads bright details into the curtain. Deep monochrome, luminous folds, shadow lettering after the fall. | Bring in native room tone across the dissolve. Keep the fall upfront. Fade up the song underneath. |
-| 05 • Reveal | Project .NP4 into the folds. It slides right as SURREAL fills the space. Small iPhone credit. Amber/violet leak, then black. | Align completion of SURREAL.NP4 with the chosen song cue. Carry the song across black. |
+## Source evidence
 
-## Haircut alternative B • Concept only
+Times are seconds from each source start. Audio and frame observations are approximate except where an exact frame timestamp is given.
 
-Candidate 5AF5E89C-C944-4E70-B27B-D30896811EE2 (1).MOV. A has one clear setup and payoff. B could build instant affinity but risks two cold opens. If the joke works by itself, take its shortest intelligible setup and reaction. Match the last face angle to the piano stare, share one awkward pause, trim the piano lead-in by the time added, and save the sole blip for trumpet. Reject B if it needs explanation or delays the trumpet.
+| Take | Verified observations |
+| --- | --- |
+| Haircut | Identical duplicates. 8.267 s, upright 480×854 H.264 at 30 fps, full range, untagged, treated as SDR. Mono 44.1 kHz. Closing reaction around 8.00. |
+| Piano | 28.485 s, +90° rotation. Camera glance around 1.0–1.5. First strikes around 3.37 and 4.12. Next phrase at 6.43, 7.17 and 7.89. |
+| Trumpet | 7.737 s, −90° rotation. Brass starts immediately. Whisper audible under the horn around 3.8–5.5, strongest consonants near 4.45–4.65. Another short sound near 5.8. Exact words partly masked. |
+| Curtain | 9.962 s, landscape 1920×1080 H.264 Rec.709. 290 frames with variable durations averaging 29.11 fps. Use timestamps. Silhouette clears around 6.9, impact near 7.1. The camera tilts down and the framing changes. |
+| Song | Stereo 44.1 kHz MP3. Opening attacks near 0.05, 3.05, 6.05 and 9.05. Major change near 12.05. |
 
-## Creator constraints
+Piano and trumpet are 1920×1080 10-bit HEVC at approximately 60.00 and 59.97 fps, both portrait on display. Dolby Vision profile 8, compatibility 4, HLG/BT.2020 base. Piano, trumpet and curtain each have a 48 kHz stereo track.
 
-- “Do not re-cut around this yet.”
-- “Keep it simpler than the heavy transitions planned for later in the video, but intentional enough to act as a tiny sneak peek signaling that real production value is starting.”
-- “fade to black (or a minimal dark placeholder) while the song continues playing.”
+## Proposed cut • awaiting review
+
+| Source range | Direction |
+| --- | --- |
+| Haircut 4.500–8.233 | Enter on the question. Preserve delivery and the reaction. Cut from the closed mouth to the returning glance. Share one pause. |
+| Piano 1.067–8.100 | Skip the hand reaching at the camera. Keep room tone and about 2.30 s before the first note. Mild warmth and restrained corners. |
+| Trumpet 0.000–6.667 | Hard cut on the attack. **No blip.** Progressively bend, detune, filter and spread the outgoing piano. Keep real brass clear. Pull the tail down before the whisper. |
+| Curtain 3.200–9.933 | Lead with native room sound and try a 0.40 s light-matched dissolve after the whisper. Bring in the song from its start underneath. Preserve the fall and impact. |
+| Reveal | Try completing SURREAL.NP4 at song 6.05 (curtain 9.25). Fade immediately to black and keep the song playing. Stop before the main video. |
+
+The whisper opens the surreal world. A private A/B tests +1.8 dB with a broad +1.4 dB presence lift around 4.5 kHz, eased in and out over 3.80–5.54 with a lighter second ride around 5.8. The horn also rises. Keep the voice natural and check on a phone.
+
+## Curtain review gate
+
+Use the actual moving curtain. The exact words **NP4 productions** must appear inside the fabric like the existing shadow. No synthetic replacement, frozen background or conventional title card. The silhouette falls first. Let the projection emerge from that action.
+
+Three private stills at source PTS 7.728333 test perspective, fold displacement, variable softness and shadow density. Choose A (natural), B (amber/violet serif) or C (split color) before animation. For motion, follow the action from the silhouette toward the blade, track the creases through the tilt and mask occlusions. The fixed study crop only applies to this frame. Keep the strongest psychedelic effects for later.
+
+Carry the production identity into **SURREAL.NP4** using the SONGNAME.NP4 convention. Retain a small iPhone filming credit. Confirm spelling privately.

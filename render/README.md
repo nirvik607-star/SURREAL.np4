@@ -2,6 +2,16 @@
 
 Run from repo root with Python 3.10+, FFmpeg and FFprobe (tested with FFmpeg 7.1, libx264, zscale and tonemap). Install Python dependencies with `python -m pip install -r requirements.txt`. Set NP4_FONTS to a URW Base35 directory with NimbusSansNarrow-Bold.otf and NimbusSans-Regular.otf or use Windows Arial fallback. NP4_CREDIT overrides the default “Shot on iPhone” locally. Confirm the byline before using it.
 
+## Intro 03 • private stills
+
+Run `python render/curtain_stills.py assets/IMG_9534.MOV renders/curtain03` on the original landscape SDR source. The three PNGs use the Windows fonts in LOOKS. Use `--fonts` for a different directory containing those files. The script samples one frame and estimates warp and density from its luminance. It has no temporal tracking.
+
+The default SDR, HLG and PQ routes remain available. For these particular bright HLG shots, test `media.video(path, start, count, hlg_npl=350)` for piano and `hlg_npl=450` for trumpet. These optional zscale trims use a fixed Mobius peak of 10. At 1.10 s and 1.70 s respectively, the share of pixels with all RGB channels at least 250 fell from 16.8% to 0.7% and 38.9% to 0.25% on sampled frames. H.264 samples from all four sources passed the Rec.709 check. Review moving shots before locking the grade.
+
+## Intro 02 • historical tests only
+
+The commands below describe the old edit. Do not use this cut as Intro 03.
+
 - `python render/study.py` makes a six-second synthetic title test with a temporary score.
 - `python render/test_edit.py` generates test inputs in a temp directory and checks the edit. No private media needed.
 - `python render/media.py assets/IMG_9478.MOV assets/IMG_9179.MOV assets/IMG_9534.MOV` reports early frame tags. Pass the haircut path too for inspection only.
