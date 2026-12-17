@@ -1,11 +1,9 @@
 # SURREAL.NP4
 
-**Intro 03 • Widescreen review.** [Current brief](INTRO.md). The haircut is removed. Open in portrait on the piano stare, cut wide to the keys and keep 16:9 through the concert, filming credit, real curtain and song reveal. Stop on black with music playing.
+**Intro 03 • Parked for a replacement whisper.** Read [the brief](INTRO.md). No new build. The 24.6 s widescreen cut at 9eea1be is a rejected timing and framing reference. Its 960×540 review files and previous portrait previews are unsuitable for mastering.
 
-The 24.6 s private review uses the local renderer at 960×540, 30 fps. The full band performance is lightly retimed around the natural-speed whisper. Piano continues underneath. A dedicated credit replaces the small byline. Curtain B stays amber/violet with a brief color separation ahead of the reveal.
+**Keep** the awkward piano opening, the complete concert, the real curtain and shadow treatment B. Restore full portrait compositions, natural timing and continuous, clearly audible piano. Place the filming credit in the scene. No haircut, hand crop, conspicuous zoom or standalone black credit.
 
-**Next** • Check the full overlap, whisper clarity, projection motion and transition at normal speed. Confirm the credit design before finishing. The review uses Windows type and manual motion keys. Resolve import and phone playback remain unverified.
+**Next** • Wait for the creator’s new whisper or explicit direction to proceed without it. Confirm the exact filming mark before finishing it. Then audition only the piano, concert and whisper overlap. Review one curtain frame before motion work. Use the original local files, preserve quality and keep media, names and local paths private.
 
-Prioritize low usage. Cache unchanged shots locally and review changed ranges first. Keep personal media, stems, timelines and the byline out of Git.
-
-[Render notes](render/README.md) · [Session protocol](AGENTS.md)
+[Prior renderer and checks](render/README.md) · [Session protocol](AGENTS.md)

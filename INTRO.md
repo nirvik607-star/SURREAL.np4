@@ -1,6 +1,16 @@
-# Intro 03 • Widescreen
+# Intro 03 • Parked before the next build
 
-Keep the opening raw. The piano stare is the setup. Let the real performances lead into a much more crafted production identity. No haircut or electronic blip.
+The viewer should feel the awkwardness and wonder what is happening musically from the first sound of the band. Keep the phone footage raw. Let production value emerge gradually. No haircut or electronic blip.
+
+## Next pass
+
+- **Piano.** Keep the whole portrait frame, including face and hands. Let the stare and silence breathe, then play through a recognizable phrase. The previous 3.733 s picture cut felt rushed. Audition the cut after the phrase around source 7.89 s or later. No cut to a hand crop.
+- **Concert.** Show the complete 7.737 s take from its first frame, full portrait at native speed. Keep the piano playing continuously and comparably present through the horn and whisper. No obvious gain drop or replacement with just a tail. Try a short, gentle brass entrance under the last piano moment, preserving the first attack and sync. Prefer a clean picture cut. A key-white to pale stone match is optional only if effortless.
+- **Whisper.** The creator places the disbelief at the beginning of the concert. The prior late estimate is inconclusive. Wait for the creator’s clean revoice. Listen in context and avoid a doubled voice. Preserve the live performance. Test audio first.
+- **Framing.** Landscape remains the overall preference. Fit both upright shots uncropped with quiet side space on a 16:9 canvas as the first test. Keep natural camera movement. No digital pushes. Let the real landscape curtain fill the frame.
+- **Curtain.** Preserve native sound, impact and movement. B is selected. After the silhouette falls, project **NP4 productions** into the fabric with amber/violet light and Bodoni type. Match the private 7.728333 s still. Check fold tracking, translucency, shadow softness, occlusion and drift. Add a subtle, perceptible shimmer tied to the light. No frozen or synthetic curtain.
+- **Credit.** Integrate the exact Shot on iPhone mark and confirmed private byline into the scene with the same physical treatment. No separate black card. Exact artwork/reference is pending. Keep the name outside Git.
+- **Reveal.** Reserve bold transitions for after the production identity. Keep the original curtain audio and bring in the song from its beginning with a spatial and tonal transition. Sync **SURREAL.NP4** to an actual song cue, fade immediately to black with music continuing and stop.
 
 ## Source evidence
 
@@ -9,29 +19,14 @@ Times are seconds from each source start. Audio and frame observations are appro
 | Take | Verified observations |
 | --- | --- |
 | Piano | 28.485 s, +90° rotation. Camera glance around 1.0–1.5. First strikes around 3.37 and 4.12. Next phrase at 6.43, 7.17 and 7.89. |
-| Trumpet | 7.737 s, −90° rotation. Brass starts immediately. Whisper audible under the horn around 3.8–5.5, strongest consonants near 4.45–4.65. Another short sound near 5.8. Exact words partly masked. |
+| Trumpet | 7.737 s, −90° rotation. Brass starts immediately. Some consonants around 4.45–4.65 are audible. Do not infer narrative timing or exact words from them. |
 | Curtain | 9.962 s, landscape 1920×1080 H.264 Rec.709. 290 frames with variable durations averaging 29.11 fps. Use timestamps. Silhouette clears around 6.9, impact near 7.1. The camera tilts down and the framing changes. |
 | Song | Stereo 44.1 kHz MP3. Opening attacks near 0.05, 3.05, 6.05 and 9.05. Major change near 12.05. |
 
 Piano and trumpet are 1920×1080 10-bit HEVC at approximately 60.00 and 59.97 fps, both portrait on display. Dolby Vision profile 8, compatibility 4, HLG/BT.2020 base. Piano, trumpet and curtain each have a 48 kHz stereo track.
 
-## Current private review • 30 fps
+## Quality and usage
 
-| Timeline | Treatment |
-| --- | --- |
-| 0–2.300 | Piano source 1.067 onward, native portrait centered on black. Preserve the awkward pause. |
-| 2.300–3.733 | Cut to landscape hands and keys on the first note. |
-| 3.733–12.467 | Hard cut wide to the actual concert. Follow the players vertically in the portrait original. Use all 232 review frames over 262 timeline frames. Stretch the sections before 3.8 and after 6.067 source seconds. Keep the whisper at speed. The real piano continues with pitch drift on filtered stereo echoes. |
-| 12.467–14.067 | Dedicated Shot on iPhone credit on black. Name confirmed privately, omit middle initial. Review typography before final. Room audio leads the picture. |
-| 14.067 onward | Landscape curtain from 3.20. Preserve the impact, then ease the picture slower after source 7.60. Native audio stays at speed. Reverse the opening guitar into the song at 15.667, release the filtering and widen into stereo. |
-| 21.717 | Complete SURREAL.NP4 on song 6.05. Fade straight to black. Music runs to 24.60. Stop here. |
+Use camera originals for finishing. Verify provenance before blaming transfer loss. Preserve source framing, rotation, timestamps and HDR metadata on ingest. Grade once from the original, avoiding stacked transcodes. Check a native-resolution frame and phone playback before final delivery. Prior SDR tests used the compatible HLG base layer. Final color delivery remains open.
 
-## Selected curtain direction
-
-Use the actual moving curtain. The exact words **NP4 productions** must appear inside the fabric like the existing shadow. No synthetic replacement, frozen background or conventional title card. The silhouette falls first. Let the projection emerge from that action.
-
-B uses amber and violet with Bodoni lettering. Match the private study at source PTS 7.728333. The review follows the action toward the blade with manual framing and keys for the projection center and lean. Each frame's luminance drives the fold warp and light scattering. Check for drift during the tilt. Keep the strongest psychedelic effects for later.
-
-Carry the production identity into **SURREAL.NP4** using the SONGNAME.NP4 convention. Retain a small iPhone filming credit. The byline is confirmed privately. Omit the middle initial. Never commit the name.
-
-A brief chromatic shadow and warm glow preview the later effects. The NP4 suffix slides right to reveal the song. Check shadow registration and the width of the final wordmark.
+Use cached previews for timing only. Inspect changed spans locally and skip new tools, architecture changes or full renders without a measurable benefit. Old renderer defaults do not implement this brief.
