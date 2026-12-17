@@ -16,22 +16,24 @@ Times are seconds from each source start. Audio and frame observations are appro
 
 Piano and trumpet are 1920×1080 10-bit HEVC at approximately 60.00 and 59.97 fps, both portrait on display. Dolby Vision profile 8, compatibility 4, HLG/BT.2020 base. Piano, trumpet and curtain each have a 48 kHz stereo track.
 
-## Proposed cut • awaiting review
+## Intro 03 B • rendered for review
+
+Keep this pass mostly raw. No extra glitches or embellishments. B is the selected still treatment. The moving shot and full cut still need review.
 
 | Source range | Direction |
 | --- | --- |
 | Haircut 4.500–8.233 | Enter on the question. Preserve delivery and the reaction. Cut from the closed mouth to the returning glance. Share one pause. |
-| Piano 1.067–8.100 | Skip the hand reaching at the camera. Keep room tone and about 2.30 s before the first note. Mild warmth and restrained corners. |
+| Piano 1.067–8.100 | Skip the hand reaching at the camera. Keep room tone and about 2.30 s before the first note. Very slight warmth. |
 | Trumpet 0.000–6.667 | Hard cut on the attack. **No blip.** Progressively bend, detune, filter and spread the outgoing piano. Keep real brass clear. Pull the tail down before the whisper. |
-| Curtain 3.200–9.933 | Lead with native room sound and try a 0.40 s light-matched dissolve after the whisper. Bring in the song from its start underneath. Preserve the fall and impact. |
-| Reveal | Try completing SURREAL.NP4 at song 6.05 (curtain 9.25). Fade immediately to black and keep the song playing. Stop before the main video. |
+| Curtain 3.200–9.933 | Keep native room sound through a 0.40 s dissolve after the whisper. Bring in the song from its start underneath. Preserve the fall and impact. |
+| Reveal | Complete SURREAL.NP4 at song 6.05 (curtain 9.25). Fade immediately to black and keep the song playing. Stop before the main video. |
 
-The whisper opens the surreal world. A private A/B tests +1.8 dB with a broad +1.4 dB presence lift around 4.5 kHz, eased in and out over 3.80–5.54 with a lighter second ride around 5.8. The horn also rises. Keep the voice natural and check on a phone.
+The whisper opens the surreal world. The mix uses +1.8 dB with a broad +1.4 dB presence lift around 4.5 kHz, eased in and out over 3.80–5.54 with a lighter second ride around 5.8. The horn also rises. Keep the voice natural and check on a phone.
 
-## Curtain review gate
+## Selected curtain direction
 
 Use the actual moving curtain. The exact words **NP4 productions** must appear inside the fabric like the existing shadow. No synthetic replacement, frozen background or conventional title card. The silhouette falls first. Let the projection emerge from that action.
 
-Three private stills at source PTS 7.728333 test perspective, fold displacement, variable softness and shadow density. Choose A (natural), B (amber/violet serif) or C (split color) before animation. For motion, follow the action from the silhouette toward the blade, track the creases through the tilt and mask occlusions. The fixed study crop only applies to this frame. Keep the strongest psychedelic effects for later.
+B uses amber and violet with Bodoni lettering. Match the private study at source PTS 7.728333. The review follows the action toward the blade with manual framing and keys for the projection center and lean. Each frame's luminance drives the fold warp and light scattering. Check for drift during the tilt. Keep the strongest psychedelic effects for later.
 
-Carry the production identity into **SURREAL.NP4** using the SONGNAME.NP4 convention. Retain a small iPhone filming credit. Confirm spelling privately.
+Carry the production identity into **SURREAL.NP4** using the SONGNAME.NP4 convention. Retain a small iPhone filming credit. The byline is confirmed privately. Omit the middle initial. Never commit the name.

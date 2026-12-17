@@ -3,6 +3,7 @@
 Run with the private source and an output directory. No motion extrapolation.
 """
 import argparse
+from functools import lru_cache
 import os
 from pathlib import Path
 import subprocess as sp
@@ -36,6 +37,7 @@ def blur(field, radius):
     return np.asarray(im.filter(ImageFilter.GaussianBlur(radius)), np.float32) / 255
 
 
+@lru_cache(maxsize=12)
 def glyphs(text, font, w, h):
     face = ImageFont.truetype(str(font), 320)
     x, y, r, b = face.getbbox(text)
@@ -44,7 +46,7 @@ def glyphs(text, font, w, h):
     return layer.crop(layer.getbbox()).resize((w, h), Image.Resampling.LANCZOS)
 
 
-def project(crop, look, fonts):
+def project(crop, look, fonts, *, anchor=(303, 592), tilt=0, opacity=1):
     name, top, bottom, w, h, sw, sh, softness = look
     plate = Image.new('L', (W, H))
     plate.paste(glyphs('NP4', fonts / top, w, h), ((W - w) // 2, (H - h - sh) // 2 - 9))
@@ -58,10 +60,10 @@ def project(crop, look, fonts):
     slope = np.gradient(soft, axis=1)
     relief = np.clip(fold * 91 + slope * 415, -15, 15)
     y, x = np.indices(luma.shape, dtype=np.float32)
-    u, v = x - 303, y - 592
+    u, v = x - anchor[0], y - anchor[1]
     # Rectify the lean and narrowing of the hanging fabric in this frame.
-    q = (u + .188 * v + relief) / (1 - .00021 * v)
-    r = (v - .141 * u + fold * 77 + .26 * relief) / (1 + .00022 * u)
+    q = (u + (.188 + tilt) * v + relief) / (1 - .00021 * v)
+    r = (v - (.141 + tilt) * u + fold * 77 + .26 * relief) / (1 + .00022 * u)
     ix = np.clip(np.rint(q + W / 2).astype(int), 0, W - 1)
     iy = np.clip(np.rint(r + H / 2).astype(int), 0, H - 1)
     mask = np.asarray(plate, np.float32)[iy, ix] / 255
@@ -86,7 +88,7 @@ def project(crop, look, fonts):
         ], axis=2)
         rgb += np.maximum(blur(luma, 46) - .36, 0)[:, :, None]*[.33, .08, .14]
     floor = np.array([.14, .123, .108]) if name == 'A' else np.array([.135, .108, .143])
-    result = rgb - np.maximum(rgb - floor, 0) * shade * .93
+    result = rgb - np.maximum(rgb - floor, 0) * shade * (.93 * opacity)
     return Image.fromarray(np.clip(result * 255 + .5, 0, 255).astype('uint8'))
 
 

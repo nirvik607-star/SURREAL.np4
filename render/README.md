@@ -1,6 +1,16 @@
 # Intro renderer
 
-Run from repo root with Python 3.10+, FFmpeg and FFprobe (tested with FFmpeg 7.1, libx264, zscale and tonemap). Install Python dependencies with `python -m pip install -r requirements.txt`. Set NP4_FONTS to a URW Base35 directory with NimbusSansNarrow-Bold.otf and NimbusSans-Regular.otf or use Windows Arial fallback. NP4_CREDIT overrides the default “Shot on iPhone” locally. Confirm the byline before using it.
+Run from repo root with Python 3.10+, FFmpeg and FFprobe (tested with FFmpeg 7.1, libx264, zscale and tonemap). Install Python dependencies with `python -m pip install -r requirements.txt`. For Intro 03 use Windows fonts including Bodoni MT Black, Georgia Bold Italic and Segoe UI Semibold. NP4_FONTS can point to that directory. The old Intro 02 tools instead expect URW Base35 or Windows Arial.
+
+## Intro 03 B • private review
+
+Set NP4_CREDIT locally to the full confirmed byline. It defaults to “Shot on iPhone”. Supply paths in this order, substituting the private filenames.
+
+```text
+python render/cut03.py assets/hair.mov assets/piano.mov assets/band.mov assets/curtain.mov assets/song.mp3 renders/Intro-03-B.mp4
+```
+
+Use a new output name for each pass. FFmpeg overwrites its target. The review assumes the specific sources and orientations in INTRO.md. Frame 112 starts piano, 323 starts trumpet and 511 starts the curtain and song. The last 12 trumpet frames dissolve. Recheck the anchors in cut03.py if timing changes. The projection uses hand-keyed motion and live fold displacement. It does not solve a full deformation mesh.
 
 ## Intro 03 • private stills
 
