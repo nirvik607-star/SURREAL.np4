@@ -1,11 +1,11 @@
 # SURREAL.NP4
 
-**Intro 04 • Revision requested.** The prior 41.8 s local export passed decode and sync checks, but the curtain lettering slipped, the scene ran long and the title interrupted the transition. Keep the 19.34 s v3 opening mix. The song vocal starts within its first second. The grass needs its own time before playback.
+**Intro 04 • Awaiting creator review.** The local 34.35 s cut follows the [revised plan](INTRO.md). A shorter curtain precedes the complete band take. Whisper lettering follows the pavement. The held final frame leads into grass, then black. No title. The song starts at 21.60 s and the first letter appears around 22.13 s.
 
-The [revised brief](INTRO.md) distinguishes requested changes from proposed timing and effects. The filming mark and font references are pending. This revision has yet to be rendered.
+All 2,061 frames decoded at 1080p60. The opening measured zero offset against v3. Curtain tracking was refined, with some residual motion. The filming mark and type remain provisional. Physical phone playback is untested.
 
 ## Next chat
 
 ```text
-Build Intro 04 from the private v3 mix and camera originals. Read AGENTS.md, README.md and INTRO.md. Locate the brass and first sung pickup first. Cut piano → short tracked curtain → full band → held last frame into grass → kinetic lyrics on black. Embed both whispers in the pavement on their syllables. Remove the title entirely. Check fabric drift, intact v3 timing and readability from the first vocal. Use provisional type while artwork is pending. Deliver one verified local MP4 through the opening exchange. Skip later verses and the old cut order.
+Review Intro 04 against the creator’s latest feedback. Read AGENTS.md, README.md and the relevant sections of INTRO.md. Inspect the requested moments in the local cut first, especially the moving folds, pavement word spacing and first vocal pickup. Preserve v3 sync, the full band and the direct transition to lyrics. Use new references if supplied. Verify changed frames, audio alignment and small-screen readability. Return one local revision for review. Skip later verses unless requested. Keep all private media and wording out of Git.
 ```
