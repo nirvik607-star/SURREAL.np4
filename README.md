@@ -1,9 +1,9 @@
 # SURREAL.NP4
 
-**Intro 04 bridge A received positive feedback.** Keep its sampled guitar lead-in as the working baseline. A+ tests a slightly fuller concert recording. The final balance and audience playback checks remain open. See [audition results](REVIEW.md#bridge-audition-results), [brief](INTRO.md) and [later direction](VISION.md). No picture changes.
+**The creator approved bridge A+.** Preserve its sampled guitar lead-in and fuller band balance. [Audition results](REVIEW.md#bridge-audition-results) document the choice. Picture integration and device checks remain open. The next proposed comparison is the curtain. See the [brief](INTRO.md) and [later direction](VISION.md).
 
 ## Next chat
 
 ```text
-Resolve the remaining bridge balance using the existing private A and A+ player. Read AGENTS.md and the bridge audition results in REVIEW.md. Start with any additional creator direction. Keep A’s sampled guitar lead-in. Compare the brass under the whispers and through the guitar entrance at a fixed playback setting. Check clarity on the intended speaker. Record the verdict and remaining device checks. Keep private details local. Skip the original A/B decision, legacy renders and picture edits. Stop at the preferred balance and next smallest test.
+Isolate the curtain quality issue at 7.17–9.52 s. Read AGENTS.md, INTRO.md and the curtain row in REVIEW.md. Locate the original take and still B locally. Match the same shadow and fold events across raw footage, unlettered retime and projection. Use only the two-line production mark. Check motion at normal speed before inspecting shadow edges, slipping and doubling. Preserve bridge A+ and keep private assets local. Skip full renders and unrelated changes. Stop at the smallest comparison for a creator verdict.
 ```

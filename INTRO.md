@@ -1,6 +1,6 @@
 # Intro • Reviewed creative brief
 
-The opening should feel ordinary until the shadow changes the room. Prepare the joke with a hint of brass. Let the voices draw us into a continuous push, then follow the last piano note into the sung exchange. These are creative decisions for testing. Bridge A’s sampled guitar lead-in received positive feedback. Retain it while testing a small lift in the band recording. No replacement picture has been made.
+The opening should feel ordinary until the shadow changes the room. Prepare the joke with a hint of brass. Let the voices draw us into a continuous push, then follow the last piano note into the sung exchange. These are creative decisions for testing. The creator approved [bridge A+](REVIEW.md#bridge-audition-results). Preserve the sampled guitar lead-in and fuller band balance. No replacement picture has been made.
 
 ## Sound and picture cues
 
@@ -28,7 +28,7 @@ Use Intro 04 as a common clock. Retain live timing and move downstream cues as n
 
 Use **landscape throughout**, including later sections. Retain the black margins beside portrait footage deliberately. Review at 1920×1080, 60 fps, SDR. Check a landscape iPhone for fine lettering and a laptop or TV with an external speaker for the likely first audience. Verify sync against built-in playback and readability from the real viewing distance. Hardware, player, connection and final HDR choice remain open.
 
-The final band balance, moving projection, tracked credit, side clearance, accelerated camera path, texture after compression and first matching B-roll shot all need evidence. See [the comparison plan](REVIEW.md). The old render scripts describe past tests only.
+The integrated sound and picture, moving projection, tracked credit, side clearance, accelerated camera path, texture after compression and first matching B-roll shot all need evidence. See [the comparison plan](REVIEW.md). The old render scripts describe past tests only.
 
 ## Source evidence
 
