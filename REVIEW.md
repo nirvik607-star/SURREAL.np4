@@ -6,7 +6,11 @@ Keep interview records, names, paths, exact credit copy, lyrics, recordings, fon
 
 Share one continuous local preview. Give absolute timestamps and a few specific listening or viewing prompts in chat. Take replies there. Keep diagnostic comparisons internal. Preserve each approval at its original scope.
 
-**Last export, before the redesign.** All 1,513 frames of the 25.217 s preview decoded at 1920×1080, 60 fps, Rec.709. Both streams start at zero. Decoded stereo audio at 48 kHz aligned with the mix at six sampled positions from frame 900 to 1502. Integrated loudness measured −16.5 LUFS and true peak −1.6 dBTP. Sampled frames show the concrete lettering, growth in both margins, the first character before black and the reply. Phone, audience display and external speaker checks remain open.
+**Current concept cut.** All 2,334 frames decoded at 1920×1080, 60 fps, Rec.709. The 38.90 s streams start together. Frame timestamps are evenly spaced. Decoded 48 kHz stereo audio matched the mix at 12 sample windows. Integrated loudness measured −14.9 LUFS with a true peak of −1.6 dBTP. Exported frames were sampled through the opening, typography and canyon. The creative result and phone, audience display and external speaker tests are still open.
+
+**Finishing risks.** Some layers use scaled previews. Rebuild the grade from originals for delivery. Check fine-grid shimmer, side reflections around the foreground, first-read text and the manually placed letters on the moving lip. Check the fall and final camera lift at normal speed.
+
+**Earlier verdicts and comparison targets**
 
 | Cue | Evidence and preference | Current treatment | Verdict or next check |
 | --- | --- | --- | --- |
@@ -30,7 +34,7 @@ The [reviewed brief](INTRO.md) led to two local 48 kHz stereo PCM auditions cove
 
 ### What the preview missed
 
-The preview reserved word positions after the pickup, but moved the initial independently. The light sweep and upward drift left out the stronger figure crossing the headline, perspective change and opening onto an image. The design review calls for larger lettering, a finer grid and selective animated color. The type comparison led to selection of Unbounded. The preferred movement combines spatial continuity with stronger graphic changes, selective color spill and occasional full-screen takeovers. The storyboard’s early passages have been superseded. The creator chose the fourth call alone and selected a real shot. Source review confirms a foreground rock lip, a downward view and a camera lift into a wider vista. The proposed handoff has yet to be rendered.
+The preview reserved word positions after the pickup, but moved the initial independently. The light sweep and upward drift left out the stronger figure crossing the headline, perspective change and opening onto an image. The design review calls for larger lettering, a finer grid and selective animated color. The type comparison led to selection of Unbounded. The preferred movement combines spatial continuity with stronger graphic changes, selective color spill and occasional full-screen takeovers. The storyboard’s early passages have been superseded. The creator chose the fourth call alone and selected a real shot. Source review confirms a foreground rock lip, a downward view and a camera lift into a wider vista. The concept implements the handoff with moving river lettering and an individual falling letter. The margin extension and the timing of the fall await review.
 
 ## Public reference observations
 

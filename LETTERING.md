@@ -22,9 +22,9 @@ Keep a bright, readable face. Carry richer color through the two recurring verbs
 - **Field.** Let near blades respond first. Extend the photographed edges gradually with the push. Refract different depth layers on the guitar pulses near 18.61, 19.74 and 20.86. Follow the blade structure into nested detail. Avoid a visible advancing boundary or a color wash doing all the work.
 - **Discovery.** Begin with a faint full composition behind the blades. The field moves around it. Keep the first word at its final coordinates throughout. Let the pickup near 22.13 bring it into light. Aim for the last grass to clear around the first line’s final stress near 23.07. The old isolated initial and pullback are rejected.
 
-## Proposed motion tests
+## Motion direction
 
-Use the [three references in their reviewed roles](REVIEW.md#public-reference-observations). The following ideas still need a creative verdict.
+Use the [three references in their reviewed roles](REVIEW.md#public-reference-observations). These targets guide the edit. The 38.90 s concept tests the direction with a single moving composition, repeated outlines, flowing color, ink reversals and split bands. Exact effects and their timing await a creative verdict.
 
 | Cue | Action to test | Watch for |
 | --- | --- | --- |
@@ -35,12 +35,14 @@ Use the [three references in their reviewed roles](REVIEW.md#public-reference-ob
 | 25.27, higher voice | Break the word into offset planes. Snap them into a single outline on the response. | Keep the camera on this side of the type. |
 | 26.71, next response | Let the earlier planes split in the opposite direction and briefly catch surrounding type. | Preserve a point of recognition. |
 | 29.05, sustained note | Repeat the word in parallel outlines around one solid line. Pass a narrow band of reversed light through it. | Check the hold against the overlapping vocal. |
-| 31.27, fourth call | Make the single passage into the first real scene. | Exact duration and framing are open. |
+| 31.27, fourth call | Make the single passage into the first real scene. | Check the passage and river lettering together. |
 
 ## Final passage and first scene
 
 **Decided.** Cross the last circular opening of the fourth call. Place the remaining three words in the incoming shot. Continue the next phrase along the physical ledge. The location should make the meaning of the line tangible.
 
-**Proposed test.** With the existing track offset, the call begins near 31.27 s. Aim to clear the letter around 31.7 s, before the next group of words. Carry one contour from the letter into the river bend. Use the camera’s natural lift to reveal depth as the verse reaches its spatial accent around 37.3 s. Track a short line against the rock, letting a foreground lip hide part of the ink. Verify perspective and first-read clarity at speed.
+**Concept cut.** The camera advances through the last opening at 31.27–31.82 s. The river is visible from the start. Curve the words with the channel, introduce small surface displacements and add a fainter, broken reflection. Preserve the natural upward tilt into the vista. The original portrait is enlarged about 19% relative to a full-height fit. Contours and displaced rock textures fill the sides.
+
+**Ledge.** From about 33.65 s, give individual letters a contact shadow, depth and slight independent shifts of balance. Around 37.3 s, let one letter tip, spin and recede. Its neighbors react. The concept uses hand-keyed rock positions and a simulated fall. Check for slipping, reflection artifacts, occlusion and readability in motion. Allow the actual landscape to lead the scene.
 
 **Progression.** Familiarity permits more abstraction. Establish a legible shape first. On repeats, split planes, exchange figure and ground or put the image inside the letters. Later, a familiar line may briefly dissolve entirely and reconstruct on a vocal accent. Alternate these moments with clean footage. A visible outline is an option when recognition needs help.

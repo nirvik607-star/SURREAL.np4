@@ -1,6 +1,6 @@
 # After the opening
 
-Euphoric, funny, personal celebration of a life in progress. “nature is surreal when nature is just nature” guides the later landscapes. L$D inspires continuous transformations and Trance inspires percussion detail. Alternate recognizable clean moments with optical trails, organic distortion and impossible camera moves. A common grain, shadow tint and halation should connect the places.
+Euphoric, funny, personal celebration of a life in progress. “nature is surreal when nature is just nature” guides the later landscapes. L$D inspires continuous transformations and Trance inspires percussion detail. Alternate recognizable clean moments with optical trails, organic distortion and impossible camera moves. A common grain, shadow tint and halation should connect the places. In the first canyon scene, let the familiar act of looking down and the immense scale of the river carry the sense of wonder. Give the real view enough time to register after the graphic transition.
 
 Keep the entire edit landscape. Review at 1920×1080, 60 fps, SDR. Check offline landscape iPhone playback and the likely first showing on laptop or TV with an external speaker. Confirm sync and distance readability on the intended setup. Reserve complex layering for after intro approval.
 
