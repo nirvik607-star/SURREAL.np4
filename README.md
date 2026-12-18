@@ -1,9 +1,9 @@
 # SURREAL.NP4
 
-The curtain motion is approved. Defer the entrance adjustment to the final pass. The local band entrance comparison awaits review. The approved [audio bridge](REVIEW.md#bridge-audition-results) remains unchanged. Device checks are pending. See [the brief](INTRO.md), [review plan](REVIEW.md) and [later direction](VISION.md).
+Band entrance B is approved. **Use distinct audio attacks to time major picture changes.** The latest local preview cuts to the curtain at 7.167 s and the band at 9.400 s on new piano notes. These times supersede the old entrance timings. The [approved bridge](REVIEW.md#bridge-audition-results) remains unchanged. See [the brief](INTRO.md), [review plan](REVIEW.md) and [later direction](VISION.md).
 
 ## Next chat
 
 ```text
-Review the existing local band entrance A/B. Read AGENTS.md and the band reveal rows in INTRO.md and REVIEW.md. Start with the creator’s preference for the shorter or longer lead-in at 9.52 s. Both use the same footage and attack at matched loudness. Record the decision and any remaining playback checks. Keep the approved bridge and curtain motion. Save the curtain entrance refinement for final creation. Keep detailed notes and media local. Skip further renders until requested.
+Use the existing local piano cue preview. Read AGENTS.md and the relevant sections of INTRO.md and REVIEW.md. Preserve the longer band prelude B and the approved curtain motion. Defer the mark entrance to final creation. Check the new cue timing at normal speed. Before integration, reconcile the earlier band start with the later voice, camera movement and approved bridge. Device checks remain open. The next proposed test is the ground credit alone. Keep assets and details local. Skip full renders.
 ```
