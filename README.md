@@ -1,9 +1,9 @@
 # SURREAL.NP4
 
-Unbounded is selected. Let color spill into nearby words and reserve full-frame changes for key accents. The round letter can open onto real footage. Favor the primary reference’s sharp graphic changes within continuous camera movement. See [lettering and cues](LETTERING.md) and [review evidence](REVIEW.md). Four private storyboard frames explore this direction. The last video predates it. Motion, footage selection and device playback remain open.
+Only the last circular opening of the fourth call enters live footage. Carry the rest of the line into the selected shot. Ground the following phrase in the actual ledge. [Direction and proposed timing](LETTERING.md) are recorded. Source movement has been inspected locally. Compositing, timing and physical playback remain untested.
 
 ## Next chat
 
 ```text
-Continue the interview in chat from the latest storyboard feedback. Read AGENTS.md, LETTERING.md and the reference table in REVIEW.md. Resolve the first footage reveal, how subsequent transitions vary and where typography yields to footage. Keep Unbounded, the anchored opening phrase, the approved sound decisions and both credit exceptions. Check the proposed cuts against source timing and actual selected footage. Preserve private material locally. Skip separate clips and the review board. When requested, verify the joins and return one continuous preview with timecoded prompts.
+Continue the design interview in chat. Read AGENTS.md, the final passage in LETTERING.md and the interview method in REVIEW.md. Start from the creator’s latest feedback and the selected footage in the private brief. Resolve the framing and placement of the words along the ledge. Offer a specific original idea and explain the musical reason. Keep the opening approvals, Unbounded and the single fourth-call transition. Protect private media and notes. Skip extra clips and boards. Stop at the requested scope. For a requested render, provide one continuous preview with timecoded prompts.
 ```

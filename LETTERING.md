@@ -4,7 +4,7 @@
 
 **Unbounded is selected** for both recorded pavement whispers and subsequent lyrics. The type study used weight 785. Adjust weight for projection and legibility. Keep the curtain mark and complete filming credit separate.
 
-Keep the camera connected between phrases. Favor the primary reference’s aggressive graphic changes on accents. Let light and color reach surrounding words. Occasionally let a word fill the screen. A push through the round counter into real footage is a recurring transition. The exact occurrences and shots remain open.
+Keep the camera connected between phrases. Favor the primary reference’s aggressive graphic changes on accents. Let light and color reach surrounding words. Occasionally let a word fill the screen. In the intro, pass through the round counter once, on the fourth call. The first three exchanges build anticipation through typography. Reserve the first live-action reveal for the selected shot.
 
 Keep a bright, readable face. Carry richer color through the two recurring verbs about seeing and feeling. Give each a distinct repeatable action. Other words can carry restrained color, variation in density or a directional edge. Let the strongest treatments rest between cues.
 
@@ -30,9 +30,17 @@ Use the [three references in their reviewed roles](REVIEW.md#public-reference-ob
 | --- | --- | --- |
 | 23.07, held stress | Send a single high-contrast wave through the ink. Let a fine blade contour cross the face and briefly reverse its light and dark areas. | The silhouette remains readable at the brightest point. |
 | 23.39–23.53, change of voice | Keep one edge of the held stress as a hinge. Find the answer at an adjoining angle in the same space. Let the first short words appear in their reserved positions. | The eye catches the reply immediately. Avoid a vertical slide between cards. |
-| 23.71, visual verb | Let the round counter act as a lens. Open a small view back into the field, with the letter still whole. | About 14 frames remain until the next word. Keep the opening legible. |
+| 23.71, visual verb | Suggest a lens with refracted outlines and reflected color. | No footage or push through yet. The next word follows in about 14 frames. |
 | 24.46, sensory verb | Echo the earlier wave in the opposite direction. Let the surrounding small type briefly catch the reflected color. | The action feels familiar on repetition. Check the rapid exit at normal speed. |
-| 25.27, higher voice | Reuse the established opening. Drive through it into the first full shot. Let the continuing lyric share the incoming space. | Test the shot’s motion and whether the next words can still be read. |
-| 26.71, next response | Test another memory within the counter. Vary the image scale or reverse the depth move. | Avoid repeating an identical zoom on every occurrence. |
+| 25.27, higher voice | Break the word into offset planes. Snap them into a single outline on the response. | Keep the camera on this side of the type. |
+| 26.71, next response | Let the earlier planes split in the opposite direction and briefly catch surrounding type. | Preserve a point of recognition. |
 | 29.05, sustained note | Repeat the word in parallel outlines around one solid line. Pass a narrow band of reversed light through it. | Check the hold against the overlapping vocal. |
-| 31.27 to section change near 33.65 | Consider a longer passage through the counter that leaves the viewer inside live footage. | Pick the exit from actual incoming motion. Check that the subject wins attention. |
+| 31.27, fourth call | Make the single passage into the first real scene. | Exact duration and framing are open. |
+
+## Final passage and first scene
+
+**Decided.** Cross the last circular opening of the fourth call. Place the remaining three words in the incoming shot. Continue the next phrase along the physical ledge. The location should make the meaning of the line tangible.
+
+**Proposed test.** With the existing track offset, the call begins near 31.27 s. Aim to clear the letter around 31.7 s, before the next group of words. Carry one contour from the letter into the river bend. Use the camera’s natural lift to reveal depth as the verse reaches its spatial accent around 37.3 s. Track a short line against the rock, letting a foreground lip hide part of the ink. Verify perspective and first-read clarity at speed.
+
+**Progression.** Familiarity permits more abstraction. Establish a legible shape first. On repeats, split planes, exchange figure and ground or put the image inside the letters. Later, a familiar line may briefly dissolve entirely and reconstruct on a vocal accent. Alternate these moments with clean footage. A visible outline is an option when recognition needs help.
