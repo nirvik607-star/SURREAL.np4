@@ -1,9 +1,9 @@
 # SURREAL.NP4
 
-The refined 38.90 s concept is the current private review cut. It keeps the opening and mix. Later changes include curved light trails, a longer view through the last circular letter, surface-colored type and smoother closing motion. See [scene cues](LETTERING.md#final-passage-and-first-scene) and [export checks](REVIEW.md#comparison-plan). Creative verdict, physical playback and final grade remain open.
+Work is paused after the concept review. The two detailed production plans remain private. The next phase is still approval. The motion draft must be revised after that review. Previous [technical checks](REVIEW.md#comparison-plan) cover the existing concept only.
 
 ## Next chat
 
 ```text
-Start from the latest feedback on the continuous refined preview. Read AGENTS.md, the current checks in REVIEW.md and the matching cue in INTRO.md or LETTERING.md. Check whether the opening onto live action reads, the letters sit on their surfaces and the closing motion feels smooth. Preserve the earlier approvals. Offer a specific creative suggestion based on the footage. Keep all personal material local. Use timestamps in chat, skip separate clips and verify any requested revisions in a single continuous preview. Stop at the requested scope.
+Read AGENTS.md and the first private plan. Start by comparing original capture quality against the working and viewing copies. Then review one still at a time. Revisit the length and physical detail of the transition, the choice of surface and the ambition of the typography. Keep all personal material local. Preserve earlier approvals. Stop at explicit still approval. Reopen the second private plan for creator adjustments and recording notes. Return the revised plan before any animation. Skip full renders and review boards.
 ```
