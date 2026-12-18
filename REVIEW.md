@@ -6,7 +6,11 @@ Keep interview records, names, paths, exact credit copy, lyrics, recordings, fon
 
 Share one continuous local preview. Give absolute timestamps and a few specific listening or viewing prompts in chat. Take replies there. Keep diagnostic comparisons internal. Preserve each approval at its original scope.
 
-**Current concept cut.** All 2,334 frames decoded at 1920×1080, 60 fps, Rec.709. The 38.90 s streams start together. Frame timestamps are evenly spaced. Decoded 48 kHz stereo audio matched the mix at 12 sample windows. Integrated loudness measured −14.9 LUFS with a true peak of −1.6 dBTP. Exported frames were sampled through the opening, typography and canyon. The creative result and phone, audience display and external speaker tests are still open.
+**Refined concept cut.** All 2,334 frames decoded at 1920×1080, 60 fps, Rec.709. The 38.90 s streams start together. Frame timestamps are evenly spaced. Decoded 48 kHz stereo audio matched the mix at 12 sample windows. Integrated loudness measured −14.9 LUFS with a true peak of −1.6 dBTP. Exported frames were sampled through the opening, typography and canyon. The creative result and phone, audience display and external speaker tests are still open.
+
+**Refinement.** The earlier ending held source frames despite correct export timestamps. The new version uses motion interpolation, a gentler slowdown and a moving crop. The last opening shows live scenery longer. The river treatment now follows the local water color. Stone letters share the left and right sides. Earlier lyric screens use curved light ribbons and short, local exposure accents.
+
+**Motion check.** From 36.00 to 38.45 s, compare consecutive frames in the same central 585 × 370 region above the typography. The previous version had 104 of 147 pairs below a mean absolute gray-level change of 0.6 on an 8-bit scale. The new one had zero. This measures held images. Check the perceived motion and interpolation on the intended display.
 
 **Finishing risks.** Some layers use scaled previews. Rebuild the grade from originals for delivery. Check fine-grid shimmer, side reflections around the foreground, first-read text and the manually placed letters on the moving lip. Check the fall and final camera lift at normal speed.
 

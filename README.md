@@ -1,9 +1,9 @@
 # SURREAL.NP4
 
-A single private 38.90 s concept cut now runs from piano through the first canyon scene. The [technical checks](REVIEW.md#comparison-plan) passed. The redesigned grass, Unbounded lyrics, passage through the fourth call, river lettering and falling letter await creative review. Check the [scene notes](LETTERING.md#final-passage-and-first-scene) for what was actually tried. The concept uses proxy layers. Physical playback and final finishing remain open.
+The refined 38.90 s concept is the current private review cut. It keeps the opening and mix. Later changes include curved light trails, a longer view through the last circular letter, surface-colored type and smoother closing motion. See [scene cues](LETTERING.md#final-passage-and-first-scene) and [export checks](REVIEW.md#comparison-plan). Creative verdict, physical playback and final grade remain open.
 
 ## Next chat
 
 ```text
-Start with timecoded feedback on the 38.90 s concept cut. Read AGENTS.md, the current checks in REVIEW.md and the relevant cue in INTRO.md or LETTERING.md. Preserve accepted opening decisions. Check lyric readability, river motion, the extended margins and letter contact on the ledge at normal speed. Offer one original idea grounded in the lyric and actual shot. Keep private sources local. Avoid separate clips or a review board. Verify any requested changes in one continuous preview. Stop at the requested scope.
+Start from the latest feedback on the continuous refined preview. Read AGENTS.md, the current checks in REVIEW.md and the matching cue in INTRO.md or LETTERING.md. Check whether the opening onto live action reads, the letters sit on their surfaces and the closing motion feels smooth. Preserve the earlier approvals. Offer a specific creative suggestion based on the footage. Keep all personal material local. Use timestamps in chat, skip separate clips and verify any requested revisions in a single continuous preview. Stop at the requested scope.
 ```

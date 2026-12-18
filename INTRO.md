@@ -2,7 +2,7 @@
 
 The room starts ordinary. Shadow changes the light, the piano carries the cut to the band and the voices pull the camera down to the grass. The field grows beyond the frame. Its broken edges become print while the camera is still moving.
 
-**Keep** the approved curtain attachment, piano-cued cuts, longer prelude, soft band entrance, signature artwork and [A+ band balance](REVIEW.md#bridge-audition-results). **In review** are the extended musical fade, field, redesigned lyrics and first scene. The single local concept cut ends at 38.90 s. Save the curtain mark’s first appearance for finishing. This is a review of part of the opening.
+**Keep** the approved curtain attachment, piano-cued cuts, longer prelude, soft band entrance, signature artwork and [A+ band balance](REVIEW.md#bridge-audition-results). **In review** are the extended musical fade, field, redesigned lyrics and first scene. The latest local refinement ends at 38.90 s. Save the curtain mark’s first appearance for finishing. This is a review of part of the opening.
 
 ## Sound and picture cues
 
@@ -16,10 +16,10 @@ Use the current continuous preview clock at 60 fps. Cue picture from audible att
 | 14.69–18.76 s | Keep the live whisper uncaptioned. Print each recorded repetition directly on the moving sidewalk in two lines. Begin the downward push with the first. Match the last moving frame at 17.23 to the higher resolution still through 17.67. | Preserve the live voice and both recordings. Maintain piano and band under them. A faint filtered instrumental resonance starts under the repeat. |
 | 17.1–21.60 s | Extend photographed grass subtly as the portrait grows. Follow real blades into refraction, then nested detail at smaller scales. Keep the dark gap as the destination. | Open the guitar lead with pulses around 18.61, 19.74 and 20.86. Release the brass first. Connect the final piano note to the singer. |
 | 21.60–23.07 s | Place the full first phrase faintly in the dark opening. Moving blades uncover fixed letters. Illuminate each word on its syllable. Finish the dive around the last stress of the first line. | The source track fades up from 21.60 to 22.12. Check the handoff for a level step or a second apparent start. |
-| 23.07–25.217 s | Use the enlarged stress as a pivot into the reply. Use light and color spill to suggest depth. Stay within typography. | Follow the actual syllables. The record now continues through the first verse entrance. |
+| 23.07–25.217 s | Use the enlarged stress as a pivot into the reply. Let curved light ribbons radiate from the round counter. Use local brightness accents on vocal stresses. Stay within typography. | Follow the actual syllables. The record now continues through the first verse entrance. |
 | 25.22–31.27 s | Increase the complexity of the type on repeats. Reserve the actual passage into live action for the fourth call. | Let the earlier vocal exchanges establish the visual pattern. |
-| Around 31.27–33.65 s | Push through the round counter of the final call into the chosen ledge shot. The rest of the line plays within that footage. | The last three words ripple across the river. The incoming verse is already in the shot. |
-| Around 33.65–38.90 s | Upright letters balance on the rock lip. One tips and falls as the view opens. | The spatial accent arrives near 37.3 s. The fade closes the concept preview only. |
+| Around 31.27–33.65 s | Hold a moving wide view inside the final round counter and push through to the river by 32.09 s. The rest of the line plays within that footage. | The last three words ripple across the river. The incoming verse is already in the shot. |
+| Around 33.65–38.90 s | Distribute sandstone lettering between the extended left side and the real right ledge. One letter tips and falls as the view opens. | The spatial accent arrives near 37.3 s. The fade closes the concept preview only. |
 
 ## Lettering and movement
 
