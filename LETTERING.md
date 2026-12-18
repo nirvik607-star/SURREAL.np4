@@ -1,19 +1,33 @@
 # Lettering from the sidewalk onward
 
-Use the supplied upright II Vorkurs Bold outlines for transcriptions, sung words and subsequent type. Keep the projection mark and the filming credit including its signature as separate drawings. The two image references have different jobs. The type sample guides the soft falloff around a readable shape. The skull guides the transition from dense masses through square checks to sparse points. Its palette is optional. The method below describes the local preview. Tune the values after actual playback.
+## Direction for the next test
+
+Use one family for both recorded pavement whispers and subsequent lyrics. Keep the projection mark and complete filming credit separate. The previous geometric face is under replacement. The local still compares Space Grotesk, Unbounded and Fraunces with matched words and line widths. No family has been chosen.
+
+Keep a bright, readable face. Carry richer color through the two recurring verbs about seeing and feeling. Give each a distinct repeatable action. Other words can carry restrained color, variation in density or a directional edge. Let the strongest treatments rest between cues.
 
 ## Build the print
 
-1. Typeset at double size or higher, respecting the native proportions and open counters. Compose the full resting phrase first. Reserve each position so earlier words stay put.
-2. On each word’s own plane, measure signed distance from its silhouette, positive inside. Average distance in square cells. At 1080p use a 5 px pitch for ordinary sung words and 6–8 px for large accents. The pavement uses 7 px cells on a 1360 × 412 decal before perspective projection.
-3. Start the Bayer matrix with rows `0 2` and `3 1`. Expand twice by placing four copies of four times the matrix in quadrants with offsets 0, 2, 3 and 1 in reading order. Threshold with (rank + 0.5) / 64. Keep a small seeded perturbation fixed across frames. Never regenerate random grain on a hold.
-4. Increase coverage toward the stem interior. Outside the contour, start near half coverage and decrease exponentially over roughly one to three cells. Use the contour normal against a chosen direction to bias the spread. Thin the farthest points. Preserve a connected central stroke. Change direction and density between words while holding the palette.
-5. Reveal the core on the vocal onset. Open the edge for four frames at 60 fps and hold. Remove ink in threshold order on release. For a rapid run shorten the spread first. Keep the grid attached through every camera move. A faint offset color edge and a single light pass across the emphasis are optional. Remove the accent first if the voice loses focus.
+1. Compose a full frame before animating. The first line spans about 88% of the width in the study. Preserve native proportions, word gaps and open counters. Check the layout at phone size.
+2. Use the type reference for the falloff and the skull for distinct regions of solid ink, checks and open space. The earlier 5–8 px cells on sung type read as noise. Test 1–2 px at 1080p with matched relative scale on the projected whispers. Judge again after compression.
+3. Sample the glyph silhouette at high resolution and compute distance to its edge. Keep the center connected. Use the contour direction to vary the thickness of a thin colored rim. Keep the square grid fixed to the letter.
+4. For an 8 × 8 Bayer threshold start with rows `0 2` and `3 1`. Expand twice with four copies of four times the matrix, adding 0, 2, 3 and 1 in reading order. Compare the fractional color level with (rank + 0.5) / 64 to alternate adjacent tones. Animate the underlying light field selectively. Keep the ranks fixed.
+5. For ordinary words illuminate a legible core on the syllable, let the edge settle over 3–5 frames and hold. Shorten the spread on rapid runs. Keep an outgoing stress dim on overlaps. Reverse the edge direction on a repeat before adding another effect.
 
-## Apply it to the cut
+## Picture and sound
 
-- **Concrete.** Project both lines through the tracked slab transform and camera move. Supersample the projection, let local brightness and pits break the ink and check the apostrophe at playback size. The two onset sets in seconds are 14.69 / 15.08 / 15.49 / 15.78 and 16.79 / 17.16 / 17.64 / 17.94. Reverse the main spread direction on the repeat. Dissolve at 16.30–16.66 and 18.35–18.76.
-- **Field.** Sample the lower strip of the last camera frame. Use its luminance and an irregular moving boundary to reveal clumps into both margins. Vary refraction, violet, green and amber with the three guitar pulses. Use a 4 px screen grid on the midtones as a visual lead into print. Maintain a dark pocket and watch for reflected edges.
-- **Pickup.** Seed the first character from sparse squares during the moving dive at 21.60. Resolve by 22.13. Ease from a close view into the set line by 22.52. Keep the first complete word near 22.33. The leading character is the deliberate exception to the normal onset rule.
-- **Call and reply.** Put a compact line above a much larger stress at 23.07. Between 23.39 and 24.12 let the view tilt and move down one composition. The lower stress briefly remains as a dim anchor while the answer starts near 23.53. Give the answer its own hierarchy, with accents around 23.71 and 24.46. Let the words hold their shape.
-- **Reuse test.** In a quiet landscape keep the type family, grid and vocal timing. Reduce scale and spread. Test whether the shot alone can provide movement. Check recognition on the first viewing, stability in compression, spacing at distance and attention to the subject before carrying over the camera move.
+- **Concrete.** Keep both repetitions tracked to the same slab. Preserve the live voice without transcription. The recorded word cues are 14.69 / 15.08 / 15.49 / 15.78 and 16.79 / 17.16 / 17.64 / 17.94 s. Test the smaller grid against the real pits in the concrete.
+- **Field.** Let near blades respond first. Extend the photographed edges gradually with the push. Refract different depth layers on the guitar pulses near 18.61, 19.74 and 20.86. Follow the blade structure into nested detail. Avoid a visible advancing boundary or a color wash doing all the work.
+- **Discovery.** Begin with a faint full composition behind the blades. The field moves around it. Keep the first word at its final coordinates throughout. Let the pickup near 22.13 bring it into light. Aim for the last grass to clear around the first line’s final stress near 23.07. The old isolated initial and pullback are rejected.
+
+## Proposed motion tests
+
+Use the [three references in their reviewed roles](REVIEW.md#public-reference-observations). The following ideas still need a creative verdict.
+
+| Cue | Action to test | Watch for |
+| --- | --- | --- |
+| 23.07, held stress | Send a single high-contrast wave through the ink. Let a fine blade contour cross the face and briefly reverse its light and dark areas. | The silhouette remains readable at the brightest point. |
+| 23.39–23.53, change of voice | Keep one edge of the held stress as a hinge. Find the answer at an adjoining angle in the same space. Let the first short words appear in their reserved positions. | The eye catches the reply immediately. Avoid a vertical slide between cards. |
+| 23.71, visual verb | Let the round counter act as a lens. Open a small view back into the field, with the letter still whole. | Reserve an actual passage into the next shot for the section change. |
+| 24.46, sensory verb | Echo the earlier wave in the opposite direction. Let the surrounding small type briefly catch the reflected color. | The action feels familiar on repetition. Check the rapid exit at normal speed. |
+| Later footage | Test the final opening through negative space against the actual next shot. In a quiet landscape, reduce type size and spread. Let the shot supply motion. | Reopen if the subject is missed. |

@@ -1,9 +1,9 @@
 # SURREAL.NP4
 
-One private 25.217 s preview covers the opening through the first sung reply. The softer band entrance, curtain attachment and signature are approved. The new concrete transcription, field growth, extended musical fade and connected type need feedback. [Export checks](REVIEW.md#comparison-plan) passed. Physical playback is pending. The [lettering method](LETTERING.md) applies throughout the next full assembly.
+The [25.217 s preview](REVIEW.md#comparison-plan) passed export checks. Its coarse texture, moving initial, plain reply and conspicuous grass edges failed creative review. Keep the softer band entrance, curtain attachment and signature. See the [revised lettering direction](LETTERING.md) and [reference moments](REVIEW.md#public-reference-observations). The three local type specimens are stills. Font choice, movement and physical playback remain open.
 
 ## Next chat
 
 ```text
-Start with the latest timecoded chat feedback on the continuous preview. Read AGENTS.md, INTRO.md and LETTERING.md, then check the relevant REVIEW.md row. Preserve the approved piano cuts, soft band entrance and credit artwork. Check concrete legibility, musical continuity and the first letter over moving grass. Carry the dither rule into later sections. Keep media and personal notes local. Verify changed joins, audio alignment and device playback where available. Return one preview with timestamps in chat. Skip separate clips and review boards. Stop before the full assembly unless requested.
+Continue the focused design interview in chat. Read AGENTS.md, LETTERING.md and the reference table in REVIEW.md. Start from the latest font and motion feedback. Keep the full phrase anchored behind moving grass. Separate decisions from proposals. Resolve the effects on the two recurring verbs and the descent into the lettering before another cut. Check INTRO.md for surrounding cues. Keep all personal material local. Skip the approved opening and separate review clips. When a render is requested, verify the joins and return one continuous preview with timecoded prompts.
 ```

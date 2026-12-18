@@ -2,7 +2,7 @@
 
 The room starts ordinary. Shadow changes the light, the piano carries the cut to the band and the voices pull the camera down to the grass. The field grows beyond the frame. Its broken edges become print while the camera is still moving.
 
-**Keep** the approved curtain attachment, piano-cued cuts, longer prelude, soft band entrance, signature artwork and [A+ band balance](REVIEW.md#bridge-audition-results). **In review** are the integrated lettering, field, longer musical fade and first exchange. The single local preview ends at 25.217 s. Save the curtain mark’s first appearance for finishing. This is a review of part of the opening.
+**Keep** the approved curtain attachment, piano-cued cuts, longer prelude, soft band entrance, signature artwork and [A+ band balance](REVIEW.md#bridge-audition-results). **Rework** the field, typography and first exchange. The longer musical fade still needs a verdict. The table gives the next direction, with timings from the last preview. The single local preview ends at 25.217 s. Save the curtain mark’s first appearance for finishing. This is a review of part of the opening.
 
 ## Sound and picture cues
 
@@ -14,14 +14,14 @@ Use the current continuous preview clock at 60 fps. Cue picture from audible att
 | 7.17–9.40 s | Cut on frame 430. Project only **NP4 productions** using the serif and italic treatment from still B. Keep the approved bend with the folds, natural silhouette and shadow interruption. Refine how the light first reveals the mark in the final pass. | Keep piano and room across both cuts. Listen through 7.89. Let a quiet nonverbal band prelude rise behind the last shadow. |
 | 9.40–13.50 s | Cut on frame 564 at the next selected piano note. Hold the portrait. The filming credit and custom signature share the concrete plane from about 10.45 to 13.50. Clear both before the live voice. | Gently introduce the opening brass under the piano. Preserve the later band presence around the voices. The old 9.52 s attack is retired. |
 | 14.69–18.76 s | Keep the live whisper uncaptioned. Print each recorded repetition directly on the moving sidewalk in two lines. Begin the downward push with the first. Match the last moving frame at 17.23 to the higher resolution still through 17.67. | Preserve the live voice and both recordings. Maintain piano and band under them. A faint filtered instrumental resonance starts under the repeat. |
-| 17.1–21.60 s | Extend photographed grass through the margins. Let separate clumps spread out and up. Accelerate into a real dark gap. Refract near blades over deeper ones. | Open the guitar lead with pulses around 18.61, 19.74 and 20.86. Release the brass first. Connect the final piano note to the singer. |
-| 21.60–22.37 s | Form the first letter inside the moving field. Resolve its core on the pickup around 22.13. Pull back as the rest appears. Only then let the surroundings reach black. | The source track fades up from 21.60 to 22.12. Check the handoff for a level step or a second apparent start. |
-| 22.37–25.217 s | Build a compact call, hold the stress and reveal the reply below in the same space. | Follow the actual syllables. The last 85 ms fade closes this preview only. |
+| 17.1–21.60 s | Extend photographed grass subtly as the portrait grows. Follow real blades into refraction, then nested detail at smaller scales. Keep the dark gap as the destination. | Open the guitar lead with pulses around 18.61, 19.74 and 20.86. Release the brass first. Connect the final piano note to the singer. |
+| 21.60–23.07 s | Place the full first phrase faintly in the dark opening. Moving blades uncover fixed letters. Illuminate each word on its syllable. Finish the dive around the last stress of the first line. | The source track fades up from 21.60 to 22.12. Check the handoff for a level step or a second apparent start. |
+| 23.07–25.217 s | Hold the enlarged stress, pivot to reveal the reply in depth and distinguish the two recurring verbs. | Follow the actual syllables. The last 85 ms fade closes this preview only. |
 | Future full assembly | Continue the exchange. Test opening through a gap in held type onto the next real shot. | Recheck the section change near source 12.05, around 33.65 if the offset holds. Continue music across the join. |
 
 ## Lettering and movement
 
-Use the actual upright **II Vorkurs Bold** file and the [shared square dither](LETTERING.md) from the first transcribed whisper onward, including future lyrics and other lettering. Only the curtain mark and the complete filming credit with its custom signature keep their own artwork. Keep this rule in the next complete intro. The old margin transcription, clean placeholder lyrics and wait on black are superseded.
+Select a new family using the local stills. Use [fine square dither](LETTERING.md) from the first transcribed whisper onward, including future lyrics and other lettering. Only the curtain mark and the complete filming credit with its custom signature keep their own artwork. Keep this rule in the next complete intro. Retire margin transcription, clean placeholder lyrics, the isolated moving initial and the wait on black.
 
 Retire mixed lyric faces, stretched outlines, trails, flying fragments, uniform dot fills and the lime ending. Keep the title reveal, haircut, hand-only crop, electronic blip and separate credit card out.
 
