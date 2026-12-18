@@ -1,9 +1,9 @@
 # SURREAL.NP4
 
-**Intro 04 creative review complete.** The [brief](INTRO.md) and [section workflow](REVIEW.md) record decisions for a landscape film. The 34.35 s export documented at `f4d1558` passed technical checks. All proposed fixes still need creative review. No replacement cut has been made or approved. See [later direction](VISION.md).
+**Intro 04 awaits a listening verdict.** Two private stereo auditions cover 13.25–24.60 s. A adds a sampled guitar lead-in. B goes straight into the record. Both measure −19.0 LUFS over the 14.69–22.60 s comparison. No picture edits or creative approval. See the [review and measurements](REVIEW.md), [brief](INTRO.md) and [later direction](VISION.md).
 
 ## Next chat
 
 ```text
-Prepare the first audio-only comparison for the Intro 04 bridge. Read AGENTS.md, INTRO.md and REVIEW.md. Check local originals for clean vocal-free material first. Compare an extended instrumental lead-in against a short direct overlap around 14.69–22.6 s at matched loudness. Preserve both whispers, live voice and natural playing. Release brass before the last piano note. Protect the pickup. If clean material is unavailable, report the gap and test the short overlap. Keep private assets local. Skip legacy renders and picture changes. Stop for a listening verdict.
+Collect the creator’s listening verdict on the private Intro 04 bridge A/B. Read AGENTS.md, INTRO.md and the comparison plan in REVIEW.md. Use the existing auditions. Ask which feels continuous after the second whisper and where the handoff breaks. Check the guitar figure, repeated brass, final piano note and vocal clarity on the intended speaker. Record preference, device and remaining risks privately. Publish only sanitized production guidance. If a change is needed, identify the smallest comparison. Skip full renders and picture changes. Stop at the verdict and next test.
 ```
