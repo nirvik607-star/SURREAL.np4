@@ -1,9 +1,9 @@
 # SURREAL.NP4
 
-The local curtain comparison is ready for review. No visual decision has been made. The approved [audio bridge](REVIEW.md#bridge-audition-results) remains unchanged. Picture integration and device checks are pending. See [the brief](INTRO.md), [review plan](REVIEW.md) and [later direction](VISION.md).
+The curtain motion is approved. Defer the entrance adjustment to the final pass. The local band entrance comparison awaits review. The approved [audio bridge](REVIEW.md#bridge-audition-results) remains unchanged. Device checks are pending. See [the brief](INTRO.md), [review plan](REVIEW.md) and [later direction](VISION.md).
 
 ## Next chat
 
 ```text
-Review the existing local curtain comparison for 7.17–9.52 s. Read AGENTS.md and the curtain rows in INTRO.md and REVIEW.md. Start with the creator’s verdict at normal speed. If there is a problem, compare the same moment across stages to locate where it begins. Record the decision and remaining device checks. Preserve the approved audio bridge and keep all assets and detailed notes local. Stop before rendering anything else.
+Review the existing local band entrance A/B. Read AGENTS.md and the band reveal rows in INTRO.md and REVIEW.md. Start with the creator’s preference for the shorter or longer lead-in at 9.52 s. Both use the same footage and attack at matched loudness. Record the decision and any remaining playback checks. Keep the approved bridge and curtain motion. Save the curtain entrance refinement for final creation. Keep detailed notes and media local. Skip further renders until requested.
 ```
