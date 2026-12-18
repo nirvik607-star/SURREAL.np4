@@ -1,9 +1,9 @@
 # SURREAL.NP4
 
-**Intro 04 awaits a listening verdict.** Two private stereo auditions cover 13.25–24.60 s. A adds a sampled guitar lead-in. B goes straight into the record. Both measure −19.0 LUFS over the 14.69–22.60 s comparison. No picture edits or creative approval. See the [review and measurements](REVIEW.md), [brief](INTRO.md) and [later direction](VISION.md).
+**Intro 04 bridge A received positive feedback.** Keep its sampled guitar lead-in as the working baseline. A+ tests a slightly fuller concert recording. The final balance and audience playback checks remain open. See [audition results](REVIEW.md#bridge-audition-results), [brief](INTRO.md) and [later direction](VISION.md). No picture changes.
 
 ## Next chat
 
 ```text
-Collect the creator’s listening verdict on the private Intro 04 bridge A/B. Read AGENTS.md, INTRO.md and the comparison plan in REVIEW.md. Use the existing auditions. Ask which feels continuous after the second whisper and where the handoff breaks. Check the guitar figure, repeated brass, final piano note and vocal clarity on the intended speaker. Record preference, device and remaining risks privately. Publish only sanitized production guidance. If a change is needed, identify the smallest comparison. Skip full renders and picture changes. Stop at the verdict and next test.
+Resolve the remaining bridge balance using the existing private A and A+ player. Read AGENTS.md and the bridge audition results in REVIEW.md. Start with any additional creator direction. Keep A’s sampled guitar lead-in. Compare the brass under the whispers and through the guitar entrance at a fixed playback setting. Check clarity on the intended speaker. Record the verdict and remaining device checks. Keep private details local. Skip the original A/B decision, legacy renders and picture edits. Stop at the preferred balance and next smallest test.
 ```

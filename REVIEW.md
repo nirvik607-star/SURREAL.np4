@@ -4,7 +4,7 @@ Keep interview records, names, paths, exact credit copy, lyrics, recordings, fon
 
 ## Comparison plan
 
-The technical baseline is the 34.35 s Intro 04 export at 1080p60. Decode and alignment passed. **The first audio comparison is ready for a creator verdict.** Revised visuals are untested. See [the reviewed direction](INTRO.md) for the desired result. Record an actual before and after and the creator’s verdict here after each review.
+The technical baseline is the 34.35 s Intro 04 export at 1080p60. Decode and alignment passed. **A is the working bridge. The band level remains open.** Revised visuals are untested. See [the reviewed direction](INTRO.md) for the desired result. Record an actual before and after and the creator’s verdict here after each review.
 
 | Section and purpose | Baseline evidence and verdict | Smallest comparison and acceptance condition | Open risk or exception |
 | --- | --- | --- | --- |
@@ -23,7 +23,8 @@ The [reviewed brief](INTRO.md) led to two local 48 kHz stereo PCM auditions cove
 - **A** uses the clean opening guitar fragment before the first vocal. Three repitched, sustained variations combine to make an approximately three-second lead-in. No isolated instrumental stem was available among the inspected sources.
 - **B** keeps the live playing exposed until the original short pickup. Both versions extend the band with instrumental material from the same take. An earlier trial that repeated a trace of the live voice was discarded.
 - **Verification** covered decoded source identity for the camera and recorded voice caches, final WAV duration, sample alignment at the opening and ending, and EBU R128 measurements. Both measure −19.0 LUFS over 14.69–22.60 s and −20.1 LUFS over 18.62–21.65 s. Complete clips measure −16.9 and −16.7 LUFS respectively, both peaking at −2.5 dBTP. A simulated player test verified shared start times, switching and seeking. Physical playback remains unchecked.
-- **Listening hypothesis.** A carries the quieter interval around 20.8–21.3 more continuously. B leaves more space around the piano. Check the sampled sustain, brass repetition, perceived gap and first consonant on the audience system. Neither version has been selected.
+- **Creator feedback.** A received a positive response. Keep the sampled guitar lead-in and test a little more concert presence. No final mix approval yet.
+- **A+ follow-up.** Only the band recording changes. The proposed lift starts at 1.15 dB, eases to 0.55 dB under the recorded whispers, reaches 1.8 dB during the guitar lead-in and returns to unity by 22.05 s. The exported samples match A exactly from there onward. A+ measures −18.7 LUFS across 14.69–22.60 s and peaks at −1.6 dBTP over the complete clip. The gain difference is intentional. Check whether the band stays present without obscuring the voices. The A+ verdict and hardware checks remain open.
 
 ## Public reference observations
 
@@ -45,4 +46,4 @@ Visual samples only. The primary reference governs impact, the second guides spa
 
 | Cue and purpose | Reference moment | Evidence and problem | Preference | Hypothesis and variable | Before and after | Verdict and device checks | Risk, next test and scope |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Intro bridge, 14.69–22.6 | Live release at 17.25 and pickup near 22.13 | No overlap at 21.60 | Hear playing under the record | Vary clean lead-in length | Old bed separated the sources. Sampled and direct overlaps are ready. | Old result rejected. A/B verdict and device checks pending. | Listen for a manufactured sustain or a loss of momentum. Exact overlap follows the phrase. |
+| Intro bridge, 14.69–22.6 | Live release at 17.25 and pickup near 22.13 | No overlap at 21.60 | Hear playing under the record | Vary band level only | A+ adds a small band lift to A. | A received positive feedback. A+ and device checks pending. | Confirm the last whisper stays clear and the brass carries into the guitar. |
