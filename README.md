@@ -1,9 +1,9 @@
 # SURREAL.NP4
 
-The updated credit is at still review. Wait for approval before placing it in footage. The quieter opening is a separate local audition. Keep the approved soft band entrance, piano cuts and [later bridge](REVIEW.md#bridge-audition-results). See [the brief](INTRO.md) and [review plan](REVIEW.md).
+The local preview through block 10 is ready for feedback in chat. It includes the quieter opening, updated ground credit and [approved bridge](REVIEW.md#bridge-audition-results). The short excerpt starts at 13 s. See [the brief](INTRO.md) and [review plan](REVIEW.md).
 
 ## Next chat
 
 ```text
-Check AGENTS.md, the latest feedback and the local board. Review the new credit still first. Its separate type treatment supersedes the earlier ground credit direction. Keep the artwork, notes and references private. Do not place it in the footage before approval. Check the quieter opening separately for natural piano decay. Keep the approved band and voice balance. Record decisions and remaining checks. Skip full renders.
+Read AGENTS.md and start with the latest chat feedback for blocks 06–10. Review the margin text, moving camera handoff, acceleration into black and first clean type layout. Preserve the approved audio balance and credit artwork. Keep media and notes private. Record verdicts and remaining device checks. Leave texture and reply motion for blocks 11–12. Stop at the requested review scope.
 ```
