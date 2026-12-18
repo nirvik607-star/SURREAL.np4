@@ -1,9 +1,9 @@
 # SURREAL.NP4
 
-Band entrance B is approved. **Use distinct audio attacks to time major picture changes.** The latest local preview cuts to the curtain at 7.167 s and the band at 9.400 s on new piano notes. These times supersede the old entrance timings. The [approved bridge](REVIEW.md#bridge-audition-results) remains unchanged. See [the brief](INTRO.md), [review plan](REVIEW.md) and [later direction](VISION.md).
+Keep the piano-timed picture cuts at 7.167 s and 9.400 s and the longer prelude B. The full-volume band entrance was rejected. The softer local preview awaits review. The [approved bridge](REVIEW.md#bridge-audition-results) is unchanged. See [the brief](INTRO.md), [review plan](REVIEW.md) and [later direction](VISION.md).
 
 ## Next chat
 
 ```text
-Use the existing local piano cue preview. Read AGENTS.md and the relevant sections of INTRO.md and REVIEW.md. Preserve the longer band prelude B and the approved curtain motion. Defer the mark entrance to final creation. Check the new cue timing at normal speed. Before integration, reconcile the earlier band start with the later voice, camera movement and approved bridge. Device checks remain open. The next proposed test is the ground credit alone. Keep assets and details local. Skip full renders.
+Review the softer band entrance at normal listening volume. Read AGENTS.md and the relevant cues in INTRO.md and REVIEW.md. This update supersedes the earlier full-volume direction. Check whether the piano leads the cut and the brass blends into the quieter playing. Preserve the picture timing and later band level. Keep assets and detailed notes local. The next proposed test is the ground credit alone. Device checks and integration remain open. Skip full renders.
 ```
