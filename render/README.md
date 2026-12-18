@@ -2,7 +2,9 @@
 
 Run from repo root with Python 3.10+, FFmpeg and FFprobe (tested with FFmpeg 7.1, libx264, zscale and tonemap). Install Python dependencies with `python -m pip install -r requirements.txt`. For Intro 03 use Windows fonts including Bodoni MT Black, Georgia Bold Italic and Segoe UI Semibold. NP4_FONTS can point to that directory. The old Intro 02 tools instead expect URW Base35 or Windows Arial.
 
-## Current • widescreen
+## Historical widescreen test
+
+These scripts predate the [reviewed brief](../INTRO.md). They do not implement the current mix, credit placement, camera timing or typography. See the [comparison plan](../REVIEW.md) before choosing a test.
 
 Set NP4_BYLINE locally to the byline including “by”. Use a fresh private output directory. The integrated review uses the Windows fonts below and outputs a 960×540 SDR video, mix and five stereo stems. Substitute private source paths in order.
 
@@ -24,7 +26,7 @@ Use a new output name for each pass. FFmpeg overwrites its target. The review as
 
 ## Intro 03 • private stills
 
-Run `python render/curtain_stills.py assets/IMG_9534.MOV renders/curtain03` on the original landscape SDR source. The three PNGs use the Windows fonts in LOOKS. Use `--fonts` for a different directory containing those files. The script samples one frame and estimates warp and density from its luminance. It has no temporal tracking.
+Run `python render/curtain_stills.py assets/curtain.mov renders/curtain03` on the original landscape SDR source. The three PNGs use the Windows fonts in LOOKS. Use `--fonts` for a different directory containing those files. The script samples one frame and estimates warp and density from its luminance. It has no temporal tracking.
 
 The default SDR, HLG and PQ routes remain available. For these particular bright HLG shots, test `media.video(path, start, count, hlg_npl=350)` for piano and `hlg_npl=450` for trumpet. These optional zscale trims use a fixed Mobius peak of 10. At 1.10 s and 1.70 s respectively, the share of pixels with all RGB channels at least 250 fell from 16.8% to 0.7% and 38.9% to 0.25% on sampled frames. H.264 samples from all four sources passed the Rec.709 check. Review moving shots before locking the grade.
 
@@ -34,7 +36,7 @@ The commands below describe the old edit. Do not use this cut as Intro 03.
 
 - `python render/study.py` makes a six-second synthetic title test with a temporary score.
 - `python render/test_edit.py` generates test inputs in a temp directory and checks the edit. No private media needed.
-- `python render/media.py assets/IMG_9478.MOV assets/IMG_9179.MOV assets/IMG_9534.MOV` reports early frame tags. Pass the haircut path too for inspection only.
+- `python render/media.py assets/piano.mov assets/band.mov assets/curtain.mov` reports early frame tags. Pass the haircut path too for inspection only.
 - Copy example.json to cut.local.json and replace **all** sample cues with actual source seconds. Set the piano in/out around the stare and playing. Start the band on the trumpet and end at least 0.36 s after the whisper. Set post_fall just past the first clean frame to hold. Place song_in before song_reveal so the song enters during the curtain and has 3.1 seconds available after the cue.
 - `python render/cut.py cut.local.json` writes renders/Intro02-A.mp4. Review framing, whisper, fall and mix by ear and eye. Retain verified nonprivate cue times in the repo after review. Keep paths and credit private.
 

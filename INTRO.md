@@ -1,19 +1,34 @@
-# Intro • Review before another edit
+# Intro • Reviewed creative brief
 
-## Direction after Intro 04
+The opening should feel ordinary until the shadow changes the room. Prepare the joke with a hint of brass. Let the voices draw us into a continuous push, then follow the last piano note into the sung exchange. These are creative decisions for testing. No replacement has been reviewed.
 
-Keep the awkward stare and recognizable piano phrase, a short real curtain between piano and band, the portrait concert, a continuous push into grass and the opening sung exchange on black. Keep the title reveal out. Preserve face and hands. No haircut, isolated hand crop, electronic blip or separate credit card. Work from originals. The previous renderer and v3 mix describe historical tests.
+## Sound and picture cues
 
-- **Piano and band.** Remove the loud opening band passage. Determine its exact boundaries and whether the picture moves with that edit. Preserve the live voice and both recorded whispers. The piano should keep playing until the music takes over. Carry recognizable band sound into the track too. Rebuild from separate sources so timing, entrance, gain and tails can change independently. The previous equal-level target and rigid v3 lock are superseded.
-- **Curtain.** The real shadow, amber and violet light and treatment B remain reference points. The moving result still looks low quality. Inspect original motion, retiming, fabric texture, projection, occlusion and lettering separately before deciding which treatment to keep. The last design combined NP4 productions, the filming mark and private byline. Final artwork and type are pending.
-- **Whispers.** The pavement lettering missed the target. Use the black side space beside the portrait band to explore quiet, shaded type following the actual voice. Establish whether it replaces all embedded lettering, how each repetition is placed and what happens as the margins disappear. Keep eyes on the scene.
-- **Grass.** Keep the opening character of the push. Start while the band image is still moving. Carry the same point of interest and velocity through the source boundary. Accelerate after the live sound resolves. Determine which sound marks that change. Finish the move deliberately so it flows into the first lyric.
-- **Song.** Weave the instrumental entrance under the piano and band. An extended vocal-free opening or a carefully looped fragment is a candidate. Check source availability and audible repetition first. Separate the musical fade from the vocal entry. Preserve the pickup and let the first words arrive on black. Discuss whether the voice, text or both should build gradually.
-- **Lyrics.** Reset to simple forms at the start. Bring words in individually with the voices. The previous font mix, distortion, texture and animation quality were rejected. Ask how much movement is welcome and whether any dithering survives. Let the creator specify examples before generalizing. See [reference roles and review questions](REVIEW.md).
+Use Intro 04 as a common clock. Retain live timing and move downstream cues as needed after the musical handoff is heard. The v3 mix is a timing guide. Rebuild from separate sources.
 
-## Delivery context
+| Intro 04 time | Picture and type | Sound and reason for the cut |
+| --- | --- | --- |
+| 0–7.17 s | Preserve the awkward stare, face, hands and full upright piano frame. Let it look ordinary. | Keep real room sound and the recognizable notes. Listen around 3.37, 4.12 and 6.43. Let the 7.17 strike take us into shadow. |
+| 7.17–9.52 s | First cinematic shift. Project only **NP4 productions** as in still B. A dark mark bends with the fabric and disappears as the shadow blocks the light. Let amber roll into violet along the folds. Keep the silhouette and fabric motion natural. | Carry the piano and its room through the cut and the next note near 7.89. Try a slight widening. Leave the curtain mic out unless a specific real sound helps. Fade a faint, nonverbal band prelude in under the last shadow. |
+| 9.52–13.5 s | Cut to the portrait band in sync with the original attack. Leave the picture alone for a beat. Place the filming credit and byline in perspective on the concrete around 10.4–13.5. Clear both before the live voice. | Keep the deliberately absurd brass payoff. The prelude earns the surprise. Preserve the piano underneath and let quieter band playing remain audible. Check visible playing and room continuity. |
+| About 14–18.8 s | Keep the authentic live voice uncaptioned. The two recorded whispers enter left at 14.69 and right at 16.79 in the black margins, close to the picture at the same height. Use small softly shaded Medium, timed word by word. Fade each line before the next demand on that space. | Protect the live voice and both recorded repetitions from masking. Preserve the recorded phrasing. Let the listener hear the last breath before introducing the record. |
+| 14.69–17.25 s and beyond | Begin a slow downward push with the first recorded whisper. Preserve the right reading margin through the second. Follow one foreground blade across the last moving frame at 17.25. Match position, direction and speed through any extension. | Keep real piano playing and recognizable band sound. Preserve the quiet space around the voices. No frozen wait for the last whisper. |
+| After the second whisper through the pickup near 22.13 s | Accelerate sharply on the first clear instrumental pulse. Enter a dark gap between blades until it fills the frame. Hold black briefly before the singer. | Fade the instrumental in under both performances. Release brass first, after it is heard over the record. Carry a final recognizable piano note under the first sung word. Let the first consonant through clearly. |
+| About 22.13–34.35 s | Build the provisional sung exchange on black. Pivot the view around a stressed word to find the reply. On the next section change, open through dark space in or between the held letters onto footage. | Let the track continue across the future join. The major change at source 12.05 maps to about 33.65 in the old timeline. Re-cue after the bridge. The old 34.35 tail is a review endpoint. |
 
-The intro review used a 16:9 canvas with portrait material. [VISION.md](VISION.md) describes a vertical main edit and phone playback with an external speaker. Resolve how the intro connects to that canvas before relying on side text across the song. The vision’s earlier type ideas remain proposals. Review the framing, audio and readability on the intended device.
+## Lettering and movement
+
+- Keep B’s high-contrast serif and italic secondary line on the curtain alone. Give the two lines room to read. Track the folds before introducing the shifting light. Compare the unlettered retime with the original at matched source timestamps.
+- Use the actual **II Vorkurs** files by filename. Start with upright Medium for the matte sidewalk credit and the quieter side whispers. Reserve upright Bold capitals for the lyric entrance. Set two compact lines around center, close but separate, in pale ink on black. Enlarge one stress. Respect native proportions, counters and word gaps.
+- Compose the resting phrase first. Reserve positions. Reveal a legible word on its syllable. Let a few rows of dither spread for 3–5 frames at 60 fps, then hold. Keep one square grid. Vary the solid core, checker density, open space and direction of edge falloff separately for each word. A new palette per word is outside the chosen treatment.
+- Let the camera discover the reply in one connected composition. Land before the new line needs reading. Repeat a layout with the dither direction reversed. On fast runs shorten the bloom and clear the previous line together on a breath. For overlap keep one dim anchor beneath the lead. Reserve one brief change of light within a held word, then let it rest. Drop that accent first if attention drifts.
+- Retire the old curly lyric face, mixed fonts, stretching, folds, trails, flying fragments, uniform dot fill and lime ending. Keep the title reveal, haircut, hand-only crop, electronic blip and standalone credit card out.
+
+## Delivery and open calls
+
+Use **landscape throughout**, including later sections. Retain the black margins beside portrait footage deliberately. Review at 1920×1080, 60 fps, SDR. Check a landscape iPhone for fine lettering and a laptop or TV with an external speaker for the likely first audience. Verify sync against built-in playback and readability from the real viewing distance. Hardware, player, connection and final HDR choice remain open.
+
+The clean lead-in, actual overlap length, moving projection, tracked credit, side clearance, accelerated camera path, texture after compression and first matching B-roll shot all need evidence. See [the comparison plan](REVIEW.md). The old render scripts describe past tests only.
 
 ## Source evidence
 

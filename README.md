@@ -1,11 +1,9 @@
 # SURREAL.NP4
 
-**Intro 04 needs a creative review.** The 34.35 s local cut passed decode and audio alignment checks. The creator rejected the curtain quality, band entrance, lettering, motion and musical transition. Preserve the start of the grass move and the direct path to lyrics. The v3 mix is a timing reference. Its blend is open for revision.
-
-Read the [current brief](INTRO.md), [review log and workflow](REVIEW.md) and [later vision](VISION.md). The prior export is documented at `f4d1558`. No replacement is approved.
+**Intro 04 creative review complete.** The [brief](INTRO.md) and [section workflow](REVIEW.md) record decisions for a landscape film. The 34.35 s export documented at `f4d1558` passed technical checks. All proposed fixes still need creative review. No replacement cut has been made or approved. See [later direction](VISION.md).
 
 ## Next chat
 
 ```text
-Launch the in-depth Intro 04 review interview in a fresh chat. Read AGENTS.md, README.md, INTRO.md, REVIEW.md and VISION.md. Use grill-with-ui. Start with the rejected band entrance, curtain quality and lyric references. Ask up to three independent questions per round. Use exact moments and follow up on answers. Separate evidence, preference and tests. Review every transition, sound layer, type choice and playback target. Record decisions and unresolved risks in the section workflow. Keep private details local. Stop at the reviewed brief. No next cut yet.
+Prepare the first audio-only comparison for the Intro 04 bridge. Read AGENTS.md, INTRO.md and REVIEW.md. Check local originals for clean vocal-free material first. Compare an extended instrumental lead-in against a short direct overlap around 14.69–22.6 s at matched loudness. Preserve both whispers, live voice and natural playing. Release brass before the last piano note. Protect the pickup. If clean material is unavailable, report the gap and test the short overlap. Keep private assets local. Skip legacy renders and picture changes. Stop for a listening verdict.
 ```
