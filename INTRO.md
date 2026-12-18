@@ -1,34 +1,33 @@
-# Intro • Reviewed creative brief
+# Intro • Creative brief
 
-The opening should feel ordinary until the shadow changes the room. Prepare the joke with a hint of brass. Let the voices draw us into a continuous push, then follow the last piano note into the sung exchange. These are creative decisions for testing. The creator approved [bridge A+](REVIEW.md#bridge-audition-results). Preserve the sampled guitar lead-in and fuller band balance. No replacement picture has been made.
+The room starts ordinary. Shadow changes the light, the piano carries the cut to the band and the voices pull the camera down to the grass. The field grows beyond the frame. Its broken edges become print while the camera is still moving.
+
+**Keep** the approved curtain attachment, piano-cued cuts, longer prelude, soft band entrance, signature artwork and [A+ band balance](REVIEW.md#bridge-audition-results). **In review** are the integrated lettering, field, longer musical fade and first exchange. The single local preview ends at 25.217 s. Save the curtain mark’s first appearance for finishing. This is a review of part of the opening.
 
 ## Sound and picture cues
 
-Use Intro 04 as a common clock. Retain live timing and move downstream cues as needed after the musical handoff is heard. The v3 mix is a timing guide. Rebuild from separate sources.
+Use the current continuous preview clock at 60 fps. Cue picture from audible attacks. Shape the sound independently when an attack would interrupt the phrasing.
 
-| Intro 04 time | Picture and type | Sound and reason for the cut |
+| Time | Picture and type | Sound and purpose |
 | --- | --- | --- |
-| 0–7.17 s | Preserve the awkward stare, face, hands and full upright piano frame. Let it look ordinary. | Keep real room sound and the recognizable notes. Listen around 3.37, 4.12 and 6.43. Let the 7.17 strike take us into shadow. |
-| 7.17–9.52 s | First cinematic shift. Project only **NP4 productions** as in still B. A dark mark bends with the fabric and disappears as the shadow blocks the light. Let amber roll into violet along the folds. Keep the silhouette and fabric motion natural. | Carry the piano and its room through the cut and the next note near 7.89. Try a slight widening. Leave the curtain mic out unless a specific real sound helps. Fade a faint, nonverbal band prelude in under the last shadow. |
-| 9.52–13.5 s | Cut to the portrait band in sync with the original attack. Leave the picture alone for a beat. Place the filming credit and byline in perspective on the concrete around 10.4–13.5. Clear both before the live voice. | Keep the deliberately absurd brass payoff. The prelude earns the surprise. Preserve the piano underneath and let quieter band playing remain audible. Check visible playing and room continuity. |
-| About 14–18.8 s | Keep the authentic live voice uncaptioned. The two recorded whispers enter left at 14.69 and right at 16.79 in the black margins, close to the picture at the same height. Use small softly shaded Medium, timed word by word. Fade each line before the next demand on that space. | Protect the live voice and both recorded repetitions from masking. Preserve the recorded phrasing. Let the listener hear the last breath before introducing the record. |
-| 14.69–17.25 s and beyond | Begin a slow downward push with the first recorded whisper. Preserve the right reading margin through the second. Follow one foreground blade across the last moving frame at 17.25. Match position, direction and speed through any extension. | Keep real piano playing and recognizable band sound. Preserve the quiet space around the voices. No frozen wait for the last whisper. |
-| After the second whisper through the pickup near 22.13 s | Accelerate sharply on the first clear instrumental pulse. Enter a dark gap between blades until it fills the frame. Hold black briefly before the singer. | Fade the instrumental in under both performances. Release brass first, after it is heard over the record. Carry a final recognizable piano note under the first sung word. Let the first consonant through clearly. |
-| About 22.13–34.35 s | Build the provisional sung exchange on black. Pivot the view around a stressed word to find the reply. On the next section change, open through dark space in or between the held letters onto footage. | Let the track continue across the future join. The major change at source 12.05 maps to about 33.65 in the old timeline. Re-cue after the bridge. The old 34.35 tail is a review endpoint. |
+| 0–7.17 s | Leave the awkward stare, hands and upright piano frame alone. No extra opening type needed. | Hear the real room and notes near 3.37, 4.12 and 6.43. |
+| 7.17–9.40 s | Cut on frame 430. Project only **NP4 productions** using the serif and italic treatment from still B. Keep the approved bend with the folds, natural silhouette and shadow interruption. Refine how the light first reveals the mark in the final pass. | Keep piano and room across both cuts. Listen through 7.89. Let a quiet nonverbal band prelude rise behind the last shadow. |
+| 9.40–13.50 s | Cut on frame 564 at the next selected piano note. Hold the portrait. The filming credit and custom signature share the concrete plane from about 10.45 to 13.50. Clear both before the live voice. | Gently introduce the opening brass under the piano. Preserve the later band presence around the voices. The old 9.52 s attack is retired. |
+| 14.69–18.76 s | Keep the live whisper uncaptioned. Print each recorded repetition directly on the moving sidewalk in two lines. Begin the downward push with the first. Match the last moving frame at 17.23 to the higher resolution still through 17.67. | Preserve the live voice and both recordings. Maintain piano and band under them. A faint filtered instrumental resonance starts under the repeat. |
+| 17.1–21.60 s | Extend photographed grass through the margins. Let separate clumps spread out and up. Accelerate into a real dark gap. Refract near blades over deeper ones. | Open the guitar lead with pulses around 18.61, 19.74 and 20.86. Release the brass first. Connect the final piano note to the singer. |
+| 21.60–22.37 s | Form the first letter inside the moving field. Resolve its core on the pickup around 22.13. Pull back as the rest appears. Only then let the surroundings reach black. | The source track fades up from 21.60 to 22.12. Check the handoff for a level step or a second apparent start. |
+| 22.37–25.217 s | Build a compact call, hold the stress and reveal the reply below in the same space. | Follow the actual syllables. The last 85 ms fade closes this preview only. |
+| Future full assembly | Continue the exchange. Test opening through a gap in held type onto the next real shot. | Recheck the section change near source 12.05, around 33.65 if the offset holds. Continue music across the join. |
 
 ## Lettering and movement
 
-- Keep B’s high-contrast serif and italic secondary line on the curtain alone. Give the two lines room to read. Track the folds before introducing the shifting light. Compare the unlettered retime with the original at matched source timestamps.
-- Use the actual **II Vorkurs** files by filename. Start with upright Medium for the matte sidewalk credit and the quieter side whispers. Reserve upright Bold capitals for the lyric entrance. Set two compact lines around center, close but separate, in pale ink on black. Enlarge one stress. Respect native proportions, counters and word gaps.
-- Compose the resting phrase first. Reserve positions. Reveal a legible word on its syllable. Let a few rows of dither spread for 3–5 frames at 60 fps, then hold. Keep one square grid. Vary the solid core, checker density, open space and direction of edge falloff separately for each word. A new palette per word is outside the chosen treatment.
-- Let the camera discover the reply in one connected composition. Land before the new line needs reading. Repeat a layout with the dither direction reversed. On fast runs shorten the bloom and clear the previous line together on a breath. For overlap keep one dim anchor beneath the lead. Reserve one brief change of light within a held word, then let it rest. Drop that accent first if attention drifts.
-- Retire the old curly lyric face, mixed fonts, stretching, folds, trails, flying fragments, uniform dot fill and lime ending. Keep the title reveal, haircut, hand-only crop, electronic blip and standalone credit card out.
+Use the actual upright **II Vorkurs Bold** file and the [shared square dither](LETTERING.md) from the first transcribed whisper onward, including future lyrics and other lettering. Only the curtain mark and the complete filming credit with its custom signature keep their own artwork. Keep this rule in the next complete intro. The old margin transcription, clean placeholder lyrics and wait on black are superseded.
+
+Retire mixed lyric faces, stretched outlines, trails, flying fragments, uniform dot fills and the lime ending. Keep the title reveal, haircut, hand-only crop, electronic blip and separate credit card out.
 
 ## Delivery and open calls
 
-Use **landscape throughout**, including later sections. Retain the black margins beside portrait footage deliberately. Review at 1920×1080, 60 fps, SDR. Check a landscape iPhone for fine lettering and a laptop or TV with an external speaker for the likely first audience. Verify sync against built-in playback and readability from the real viewing distance. Hardware, player, connection and final HDR choice remain open.
-
-The integrated sound and picture, moving projection, tracked credit, side clearance, accelerated camera path, texture after compression and first matching B-roll shot all need evidence. See [the comparison plan](REVIEW.md). The old render scripts describe past tests only.
+Keep landscape throughout. Preserve negative space around portrait footage until the grass grows into it. Review in 1920×1080 SDR at 60 fps. Check the concrete and the answer on a landscape phone and at audience distance on a laptop or TV. Compare built-in playback with the intended external speaker. Hardware, player, connection, HDR delivery and the next footage match remain open. See [review criteria](REVIEW.md#comparison-plan).
 
 ## Source evidence
 

@@ -1,9 +1,9 @@
 # SURREAL.NP4
 
-The local preview through block 10 is ready for feedback in chat. It includes the quieter opening, updated ground credit and [approved bridge](REVIEW.md#bridge-audition-results). The short excerpt starts at 13 s. See [the brief](INTRO.md) and [review plan](REVIEW.md).
+One private 25.217 s preview covers the opening through the first sung reply. The softer band entrance, curtain attachment and signature are approved. The new concrete transcription, field growth, extended musical fade and connected type need feedback. [Export checks](REVIEW.md#comparison-plan) passed. Physical playback is pending. The [lettering method](LETTERING.md) applies throughout the next full assembly.
 
 ## Next chat
 
 ```text
-Read AGENTS.md and start with the latest chat feedback for blocks 06–10. Review the margin text, moving camera handoff, acceleration into black and first clean type layout. Preserve the approved audio balance and credit artwork. Keep media and notes private. Record verdicts and remaining device checks. Leave texture and reply motion for blocks 11–12. Stop at the requested review scope.
+Start with the latest timecoded chat feedback on the continuous preview. Read AGENTS.md, INTRO.md and LETTERING.md, then check the relevant REVIEW.md row. Preserve the approved piano cuts, soft band entrance and credit artwork. Check concrete legibility, musical continuity and the first letter over moving grass. Carry the dither rule into later sections. Keep media and personal notes local. Verify changed joins, audio alignment and device playback where available. Return one preview with timestamps in chat. Skip separate clips and review boards. Stop before the full assembly unless requested.
 ```
