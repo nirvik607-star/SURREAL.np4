@@ -2,7 +2,9 @@
 
 ## Direction for the next test
 
-Use one family for both recorded pavement whispers and subsequent lyrics. Keep the projection mark and complete filming credit separate. The previous geometric face is under replacement. The local still compares Space Grotesk, Unbounded and Fraunces with matched words and line widths. No family has been chosen.
+**Unbounded is selected** for both recorded pavement whispers and subsequent lyrics. The type study used weight 785. Adjust weight for projection and legibility. Keep the curtain mark and complete filming credit separate.
+
+Keep the camera connected between phrases. Favor the primary reference’s aggressive graphic changes on accents. Let light and color reach surrounding words. Occasionally let a word fill the screen. A push through the round counter into real footage is a recurring transition. The exact occurrences and shots remain open.
 
 Keep a bright, readable face. Carry richer color through the two recurring verbs about seeing and feeling. Give each a distinct repeatable action. Other words can carry restrained color, variation in density or a directional edge. Let the strongest treatments rest between cues.
 
@@ -28,6 +30,9 @@ Use the [three references in their reviewed roles](REVIEW.md#public-reference-ob
 | --- | --- | --- |
 | 23.07, held stress | Send a single high-contrast wave through the ink. Let a fine blade contour cross the face and briefly reverse its light and dark areas. | The silhouette remains readable at the brightest point. |
 | 23.39–23.53, change of voice | Keep one edge of the held stress as a hinge. Find the answer at an adjoining angle in the same space. Let the first short words appear in their reserved positions. | The eye catches the reply immediately. Avoid a vertical slide between cards. |
-| 23.71, visual verb | Let the round counter act as a lens. Open a small view back into the field, with the letter still whole. | Reserve an actual passage into the next shot for the section change. |
+| 23.71, visual verb | Let the round counter act as a lens. Open a small view back into the field, with the letter still whole. | About 14 frames remain until the next word. Keep the opening legible. |
 | 24.46, sensory verb | Echo the earlier wave in the opposite direction. Let the surrounding small type briefly catch the reflected color. | The action feels familiar on repetition. Check the rapid exit at normal speed. |
-| Later footage | Test the final opening through negative space against the actual next shot. In a quiet landscape, reduce type size and spread. Let the shot supply motion. | Reopen if the subject is missed. |
+| 25.27, higher voice | Reuse the established opening. Drive through it into the first full shot. Let the continuing lyric share the incoming space. | Test the shot’s motion and whether the next words can still be read. |
+| 26.71, next response | Test another memory within the counter. Vary the image scale or reverse the depth move. | Avoid repeating an identical zoom on every occurrence. |
+| 29.05, sustained note | Repeat the word in parallel outlines around one solid line. Pass a narrow band of reversed light through it. | Check the hold against the overlapping vocal. |
+| 31.27 to section change near 33.65 | Consider a longer passage through the counter that leaves the viewer inside live footage. | Pick the exit from actual incoming motion. Check that the subject wins attention. |

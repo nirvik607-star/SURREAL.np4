@@ -30,7 +30,7 @@ The [reviewed brief](INTRO.md) led to two local 48 kHz stereo PCM auditions cove
 
 ### What the preview missed
 
-The preview reserved word positions after the pickup, but moved the initial independently. The light sweep and upward drift left out the stronger figure crossing the headline, perspective change and opening onto an image. The design review calls for larger lettering, a finer grid and selective animated color. The new stills test type and color only. No new motion or playback result is implied.
+The preview reserved word positions after the pickup, but moved the initial independently. The light sweep and upward drift left out the stronger figure crossing the headline, perspective change and opening onto an image. The design review calls for larger lettering, a finer grid and selective animated color. The type comparison led to selection of Unbounded. The preferred movement combines spatial continuity with stronger graphic changes, selective color spill and occasional full-screen takeovers. Test the recurring opening onto real footage. Four private storyboard stills use a drawn landscape as a placeholder. No new motion, footage choice or playback result is implied.
 
 ## Public reference observations
 

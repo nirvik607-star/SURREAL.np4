@@ -16,12 +16,12 @@ Use the current continuous preview clock at 60 fps. Cue picture from audible att
 | 14.69–18.76 s | Keep the live whisper uncaptioned. Print each recorded repetition directly on the moving sidewalk in two lines. Begin the downward push with the first. Match the last moving frame at 17.23 to the higher resolution still through 17.67. | Preserve the live voice and both recordings. Maintain piano and band under them. A faint filtered instrumental resonance starts under the repeat. |
 | 17.1–21.60 s | Extend photographed grass subtly as the portrait grows. Follow real blades into refraction, then nested detail at smaller scales. Keep the dark gap as the destination. | Open the guitar lead with pulses around 18.61, 19.74 and 20.86. Release the brass first. Connect the final piano note to the singer. |
 | 21.60–23.07 s | Place the full first phrase faintly in the dark opening. Moving blades uncover fixed letters. Illuminate each word on its syllable. Finish the dive around the last stress of the first line. | The source track fades up from 21.60 to 22.12. Check the handoff for a level step or a second apparent start. |
-| 23.07–25.217 s | Hold the enlarged stress, pivot to reveal the reply in depth and distinguish the two recurring verbs. | Follow the actual syllables. The last 85 ms fade closes this preview only. |
-| Future full assembly | Continue the exchange. Test opening through a gap in held type onto the next real shot. | Recheck the section change near source 12.05, around 33.65 if the offset holds. Continue music across the join. |
+| 23.07–25.217 s | Use the enlarged stress as a pivot into the reply. Let a circular opening preview footage and spill color across neighboring type. | Follow the actual syllables. The last 85 ms fade closes this preview only. |
+| Future full assembly | Use recurring circular openings to move into real scenes. Test the first passage near 25.27 and allow later returns to differ in scale and duration. | Recheck the section change near source 12.05, around 33.65 if the offset holds. Continue music across the join. |
 
 ## Lettering and movement
 
-Select a new family using the local stills. Use [fine square dither](LETTERING.md) from the first transcribed whisper onward, including future lyrics and other lettering. Only the curtain mark and the complete filming credit with its custom signature keep their own artwork. Keep this rule in the next complete intro. Retire margin transcription, clean placeholder lyrics, the isolated moving initial and the wait on black.
+Use **Unbounded** with [fine square dither](LETTERING.md) from the first transcribed whisper onward, including future lyrics and other lettering. Only the curtain mark and the complete filming credit with its custom signature keep their own artwork. Keep this rule in the next complete intro. Retire margin transcription, clean placeholder lyrics, the isolated moving initial and the wait on black.
 
 Retire mixed lyric faces, stretched outlines, trails, flying fragments, uniform dot fills and the lime ending. Keep the title reveal, haircut, hand-only crop, electronic blip and separate credit card out.
 
